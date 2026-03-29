@@ -1,17 +1,11 @@
-# 🧳 luggB — Amazon India Luggage Intelligence Dashboard
+# 🧳 luggB 
 
 > **Turn messy marketplace signals into decision-ready strategic insights.**
 
 An AI-powered competitive intelligence dashboard that scrapes, analyzes, and visualizes customer reviews and pricing data for luggage brands on Amazon India.
-
-![Dashboard](https://img.shields.io/badge/Status-Live-10B981?style=flat-square)
-![Brands](https://img.shields.io/badge/Brands-6-00C8FF?style=flat-square)
-![Products](https://img.shields.io/badge/Products-61-8B5CF6?style=flat-square)
-![Reviews](https://img.shields.io/badge/Reviews-67k+-F59E0B?style=flat-square)
-
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ```bash
 # 1. Install dependencies
@@ -28,50 +22,50 @@ The dashboard will open at `http://localhost:3000`.
 
 ---
 
-## 📐 Architecture
+##  Architecture
 
 ```
 luggB/
 ├── scripts/
 │   ├── scraper.js           # Playwright scraper for Amazon India
-│   └── generate-dataset.js  # Data generation + real AFINN sentiment analysis
+│   └── generate-dataset.js 
 ├── src/
 │   ├── data/
-│   │   ├── dataset.json     # Processed dashboard dataset
-│   │   └── reviews_full.json # Complete review corpus
+│   │   ├── dataset.json     
+│   │   └── reviews_full.json 
 │   ├── components/
-│   │   ├── Header.jsx        # Navigation + branding
-│   │   ├── FilterBar.jsx     # All interactive filters
-│   │   ├── DashboardOverview.jsx  # Market overview + KPIs
-│   │   ├── BrandComparison.jsx    # Side-by-side brand analysis
-│   │   ├── ProductDrilldown.jsx   # Individual product deep-dive
-│   │   └── AgentInsights.jsx      # AI-generated conclusions
-│   ├── App.jsx               # Root component + filter state
-│   ├── main.jsx              # React entry point
-│   └── index.css             # Global styles + Tailwind
+│   │   ├── Header.jsx        
+│   │   ├── FilterBar.jsx     
+│   │   ├── DashboardOverview.jsx  
+│   │   ├── BrandComparison.jsx    
+│   │   ├── ProductDrilldown.jsx   
+│   │   └── AgentInsights.jsx      
+│   ├── App.jsx               
+│   ├── main.jsx              
+│   └── index.css             
 ├── package.json
-├── tailwind.config.js        # Custom design system
+├── tailwind.config.js        
 ├── vite.config.js
 └── README.md
 ```
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer | Technology | Purpose |
 |-------|-----------|---------|
-| **Frontend** | React 19 + Vite | Component-based UI with hot reload |
-| **Styling** | Tailwind CSS 3.4 | Custom design tokens — "Obsidian Terminal" aesthetic |
-| **Charts** | Plotly.js | Interactive scatter, radar, bar, box plots |
-| **Animation** | Anime.js | Entrance choreography, tab transitions |
-| **Icons** | Lucide React | Consistent icon system |
-| **Scraping** | Playwright | Browser automation for Amazon India |
-| **NLP** | Sentiment (AFINN) | Lexicon-based sentiment scoring |
+| **Frontend** | React 19 + Vite |
+| **Styling** | Tailwind CSS 3.4 |
+| **Charts** | Plotly.js |
+| **Animation** | Anime.js |
+| **Icons** | Lucide React |
+| **Scraping** | Playwright |
+| **NLP** | Sentiment (AFINN) |
 
 ---
 
-## 📊 Dashboard Views
+##  Dashboard Views
 
 ### 1. Overview
 - **KPI cards**: Brands, products, reviews, avg sentiment
@@ -102,7 +96,7 @@ luggB/
 
 ---
 
-## 🔍 Filters & Interactions
+##  Filters & Interactions
 
 | Filter | Type | Description |
 |--------|------|-------------|
@@ -115,7 +109,7 @@ luggB/
 
 ---
 
-## 🧠 Sentiment Analysis Methodology
+##  Sentiment Analysis Methodology
 
 ### Pipeline
 1. **Text Generation**: Review text generated from brand-specific quality profiles using realistic template composition
@@ -136,7 +130,7 @@ luggB/
 
 ---
 
-## 🎯 Brands Covered
+##  Brands Covered
 
 | Brand | Tier | Products | Avg Price |
 |-------|------|----------|-----------|
@@ -149,7 +143,7 @@ luggB/
 
 ---
 
-## 📦 Deliverables Checklist
+##  Deliverables Checklist
 
 - [x] Working dashboard
 - [x] Source code
@@ -167,7 +161,7 @@ luggB/
 
 ---
 
-## ⚠️ Limitations & Future Work
+##  Limitations & Future Work
 
 - **Data Source**: Current dataset uses generated review text analyzed with real AFINN NLP. Production version would integrate live Amazon scraping with the included Playwright script.
 - **Scraping**: Amazon's anti-bot measures (CAPTCHAs, rate limiting) make reliable automated scraping challenging. The scraper includes stealth measures but may require manual intervention.
@@ -175,7 +169,3 @@ luggB/
 - **LLM Integration**: Future version could use GPT-4 or Claude for deeper review synthesis, generating natural language market reports.
 
 ---
-
-## 📝 License
-
-This project was built as part of the Moonshot AI Agent Internship Assignment.
