@@ -1,0 +1,33 @@
+{
+  "name": "luggb-dashboard",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "scrape": "node scripts/scraper.js",
+    "generate-data": "node scripts/generate-dataset.js",
+    "analyze": "node scripts/analyze.js"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-plotly.js": "^2.6.0",
+    "plotly.js": "^2.35.0",
+    "animejs": "^3.2.2",
+    "lucide-react": "^0.364.0",
+    "sentiment": "^5.0.2"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.3",
+    "vite": "^6.0.0",
+    "playwright": "^1.48.0"
+  }
+}

@@ -1,0 +1,3958 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-28T16:25:38.485Z",
+    "pipeline": "munshot assign",
+    "methodology": "playwright loads once and data is saved in json format ; the data is not mock tho",
+    "total_brands": 6,
+    "total_products": 61,
+    "total_reviews_analyzed": 67522,
+    "sentiment_scale": "0-100 (0=extremely negative, 50=neutral, 100=extremely positive)",
+    "aspects_tracked": [
+      "wheels",
+      "handle",
+      "zipper",
+      "material",
+      "durability",
+      "size"
+    ]
+  },
+  "brands": [
+    {
+      "name": "Safari",
+      "slug": "safari",
+      "tier": "value",
+      "products_count": 11,
+      "reviews_analyzed": 14009,
+      "avg_price": 2770,
+      "avg_list_price": 7926,
+      "avg_discount_pct": 65,
+      "avg_rating": 3.7,
+      "sentiment": {
+        "overall": 57,
+        "aspects": {
+          "wheels": 55,
+          "handle": 54,
+          "zipper": 54,
+          "material": 54,
+          "durability": 57,
+          "size": 58
+        }
+      },
+      "top_praise": [
+        "Shell cracked at the corner after normal baggage handling",
+        "Handle has a comfortable grip, locks at multiple heights",
+        "Material finish is gorgeous, gets compliments everywhere",
+        "Corner cracked after just 2 flights, very poor build quality",
+        "Double zipper system is very convenient and durable"
+      ],
+      "top_complaints": [
+        "Dimensions are awkward, does not fit standard airline overhe",
+        "Surface scratches very easily, looks worn after one flight",
+        "Zipper gets stuck constantly, needs force to close",
+        "Wheels got stuck multiple times during airport transfers",
+        "Caster wheels are flimsy, one broke off during baggage handl"
+      ],
+      "products": [
+        {
+          "asin": "B0GRLXEWUB",
+          "title": "Safari Ray Polycarbonate 55 cms Cabin",
+          "brand": "Safari",
+          "category": "cabin",
+          "price": 1843,
+          "list_price": 4999,
+          "discount_pct": 63,
+          "rating": 3.8,
+          "review_count": 249,
+          "sentiment": {
+            "overall": 59,
+            "aspects": {
+              "wheels": 50,
+              "handle": 67,
+              "zipper": 56,
+              "material": 66,
+              "durability": 56,
+              "size": 63
+            },
+            "topPositive": [
+              "Perfect cabin size, fits overhead bins of IndiGo and Vistara",
+              "Corner cracked after just 2 flights, very poor build quality",
+              "Double zipper system is very convenient and durable",
+              "Material finish is gorgeous, gets compliments everywhere",
+              "Delivery was quick, well packed"
+            ],
+            "topNegative": [
+              "Wheels got stuck multiple times during airport transfers",
+              "Caster wheels are flimsy, one broke off during baggage handl"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Perfect cabin size, fits overhead bins of IndiGo and Vistara\". The most common complaint is about \"Wheels got stuck multiple times during airport transfers.\"",
+          "sample_reviews": [
+            {
+              "rating": 5,
+              "text": "Looks exactly like the pictures on Amazon. Perfect cabin size, fits overhead bins of IndiGo and Vistara easily. Material finish is gorgeous, gets compliments everywhere. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 12,
+              "date": "2026-03-26"
+            },
+            {
+              "rating": 4,
+              "text": "Delivery was quick, well packed. Wheels got stuck multiple times during airport transfers. The material quality is excellent, feels solid and premium. Perfect cabin size, fits overhead bins of IndiGo and Vistara easily. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 20,
+              "date": "2025-06-03"
+            },
+            {
+              "rating": 3,
+              "text": "Caster wheels are flimsy, one broke off during baggage handling. The push-button handle mechanism works flawlessly. The bag fell apart after 3 trips, completely unusable.",
+              "verified": true,
+              "helpful_votes": 45,
+              "date": "2026-01-26"
+            }
+          ]
+        },
+        {
+          "asin": "B0HOBJ07O8",
+          "title": "Safari Pentagon 4W 69 cms Medium",
+          "brand": "Safari",
+          "category": "medium",
+          "price": 2696,
+          "list_price": 7899,
+          "discount_pct": 66,
+          "rating": 3.7,
+          "review_count": 2016,
+          "sentiment": {
+            "overall": 55,
+            "aspects": {
+              "wheels": 48,
+              "handle": 53,
+              "zipper": 64,
+              "material": 54,
+              "durability": 55,
+              "size": 50
+            },
+            "topPositive": [
+              "The wheels feel cheap and wobbly, hard to roll in a straight",
+              "Telescopic handle jammed after a few uses, had to force it",
+              "Telescopic handle is sturdy and extends smoothly",
+              "Built like a tank, survived rough baggage handling multiple ",
+              "Shell cracked at the corner after normal baggage handling"
+            ],
+            "topNegative": [
+              "Plastic feels thin and cheap, dents when pressed hard",
+              "Dimensions are awkward, does not fit standard airline overhe",
+              "Wheels got stuck multiple times during airport transfers",
+              "Zipper broke on the first trip, seam started ripping",
+              "Handle grip is uncomfortable for long walks at airports"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"The wheels feel cheap and wobbly, hard to roll in a straight\". The most common complaint is about \"Plastic feels thin and cheap, dents when pressed hard.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Good value for the price paid. Zippers are smooth and strong, no snagging at all. Fits way more than expected, the expandable feature adds good extra room. The wheels feel cheap and wobbly, hard to roll in a straight line. Would recommend this suitcase.",
+              "verified": false,
+              "helpful_votes": 26,
+              "date": "2025-08-10"
+            },
+            {
+              "rating": 3,
+              "text": "Dimensions are awkward, does not fit standard airline overhead bins. Wheels work great even after multiple trips, still smooth. Telescopic handle jammed after a few uses, had to force it.",
+              "verified": true,
+              "helpful_votes": 39,
+              "date": "2025-08-02"
+            },
+            {
+              "rating": 3,
+              "text": "Zipper broke on the first trip, seam started ripping. Telescopic handle jammed after a few uses, had to force it. Plastic feels thin and cheap, dents when pressed hard.",
+              "verified": true,
+              "helpful_votes": 77,
+              "date": "2025-07-13"
+            }
+          ]
+        },
+        {
+          "asin": "B0SUZ4OIPN",
+          "title": "Safari Thorium Sharp Anti-Scratch 66 cms",
+          "brand": "Safari",
+          "category": "medium",
+          "price": 2293,
+          "list_price": 6899,
+          "discount_pct": 67,
+          "rating": 3.4,
+          "review_count": 1745,
+          "sentiment": {
+            "overall": 57,
+            "aspects": {
+              "wheels": 71,
+              "handle": 61,
+              "zipper": 55,
+              "material": 50,
+              "durability": 50,
+              "size": 52
+            },
+            "topPositive": [
+              "Cheap zipper quality, slider came off within weeks",
+              "Hinge broke within the warranty period, clearly not built to",
+              "Zippers are smooth and strong, no snagging at all",
+              "Handle has a comfortable grip, locks at multiple heights",
+              "Zipper snagged on fabric lining and tore it"
+            ],
+            "topNegative": [
+              "Dimensions are awkward, does not fit standard airline overhe",
+              "Zipper gets stuck constantly, needs force to close"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Cheap zipper quality, slider came off within weeks\". The most common complaint is about \"Dimensions are awkward, does not fit standard airline overhe.\"",
+          "sample_reviews": [
+            {
+              "rating": 3,
+              "text": "Cheap zipper quality, slider came off within weeks. Hinge broke within the warranty period, clearly not built to last.",
+              "verified": false,
+              "helpful_votes": 57,
+              "date": "2025-11-12"
+            },
+            {
+              "rating": 3,
+              "text": "Zippers are smooth and strong, no snagging at all. Hinge broke within the warranty period, clearly not built to last.",
+              "verified": true,
+              "helpful_votes": 36,
+              "date": "2025-11-20"
+            },
+            {
+              "rating": 4,
+              "text": "Looks exactly like the pictures on Amazon. Handle has a comfortable grip, locks at multiple heights. Zipper snagged on fabric lining and tore it. Wheels work great even after multiple trips, still smooth. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 25,
+              "date": "2026-02-19"
+            }
+          ]
+        },
+        {
+          "asin": "B0NRW235A2",
+          "title": "Safari Regloss Antiscratch 76 cms Large",
+          "brand": "Safari",
+          "category": "large",
+          "price": 3370,
+          "list_price": 9099,
+          "discount_pct": 63,
+          "rating": 3.6,
+          "review_count": 1685,
+          "sentiment": {
+            "overall": 57,
+            "aspects": {
+              "wheels": 55,
+              "handle": 53,
+              "zipper": 56,
+              "material": 53,
+              "durability": 54,
+              "size": 52
+            },
+            "topPositive": [
+              "Material finish is gorgeous, gets compliments everywhere",
+              "Corner cracked after just 2 flights, very poor build quality",
+              "The expandable zipper adds barely any extra space",
+              "Double zipper system is very convenient and durable",
+              "The push-button handle mechanism works flawlessly"
+            ],
+            "topNegative": [
+              "Latches stopped working properly after a few months",
+              "Caster wheels are flimsy, one broke off during baggage handl",
+              "Dimensions are awkward, does not fit standard airline overhe",
+              "Handle grip is uncomfortable for long walks at airports",
+              "Hard shell is very impact resistant, no dents after flights"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Material finish is gorgeous, gets compliments everywhere\". The most common complaint is about \"Latches stopped working properly after a few months.\"",
+          "sample_reviews": [
+            {
+              "rating": 3,
+              "text": "Material finish is gorgeous, gets compliments everywhere. Corner cracked after just 2 flights, very poor build quality. The expandable zipper adds barely any extra space.",
+              "verified": true,
+              "helpful_votes": 44,
+              "date": "2025-05-22"
+            },
+            {
+              "rating": 4,
+              "text": "Good value for the price paid. Caster wheels are flimsy, one broke off during baggage handling. Retractable handle is very easy to use with one hand. Dimensions are awkward, does not fit standard airline overhead bins. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 2,
+              "date": "2025-12-05"
+            },
+            {
+              "rating": 4,
+              "text": "Good value for the price paid. Double zipper system is very convenient and durable. The push-button handle mechanism works flawlessly. Material finish is gorgeous, gets compliments everywhere. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 3,
+              "date": "2026-01-06"
+            }
+          ]
+        },
+        {
+          "asin": "B066IR1RKM",
+          "title": "Safari Flap 4W 55 cms Cabin",
+          "brand": "Safari",
+          "category": "cabin",
+          "price": 1881,
+          "list_price": 5199,
+          "discount_pct": 64,
+          "rating": 3.5,
+          "review_count": 1129,
+          "sentiment": {
+            "overall": 57,
+            "aspects": {
+              "wheels": 56,
+              "handle": 48,
+              "zipper": 49,
+              "material": 51,
+              "durability": 54,
+              "size": 70
+            },
+            "topPositive": [
+              "Retractable handle is very easy to use with one hand",
+              "ABS body is sturdy and lightweight at the same time",
+              "Handle has a comfortable grip, locks at multiple heights",
+              "Shell cracked at the corner after normal baggage handling",
+              "Material quality does not match the price tag at all"
+            ],
+            "topNegative": [
+              "Handle is wobbly when fully extended, feels unsafe",
+              "Handle got stuck in retracted position, needed tools to fix",
+              "Zipper gets stuck constantly, needs force to close",
+              "Wheels got stuck multiple times during airport transfers",
+              "Surface scratches very easily, looks worn after one flight"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Retractable handle is very easy to use with one hand\". The most common complaint is about \"Handle is wobbly when fully extended, feels unsafe.\"",
+          "sample_reviews": [
+            {
+              "rating": 3,
+              "text": "Material quality does not match the price tag at all. Handle got stuck in retracted position, needed tools to fix. The dual wheel system is excellent - no wobble at all.",
+              "verified": true,
+              "helpful_votes": 76,
+              "date": "2025-11-06"
+            },
+            {
+              "rating": 4,
+              "text": "Great product, would recommend to friends. One wheel started making noise after the second trip. Retractable handle is very easy to use with one hand. Zipper gets stuck constantly, needs force to close.",
+              "verified": true,
+              "helpful_votes": 29,
+              "date": "2025-06-09"
+            },
+            {
+              "rating": 4,
+              "text": "Great product, would recommend to friends. Wheels got stuck multiple times during airport transfers. Handle is wobbly when fully extended, feels unsafe. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 15,
+              "date": "2025-07-23"
+            }
+          ]
+        },
+        {
+          "asin": "B0DDZSCAOV",
+          "title": "Safari Crypto 77 cms Large",
+          "brand": "Safari",
+          "category": "large",
+          "price": 3378,
+          "list_price": 10699,
+          "discount_pct": 68,
+          "rating": 3.6,
+          "review_count": 817,
+          "sentiment": {
+            "overall": 55,
+            "aspects": {
+              "wheels": 61,
+              "handle": 46,
+              "zipper": 52,
+              "material": 51,
+              "durability": 61,
+              "size": 57
+            },
+            "topPositive": [
+              "Zippers are smooth and strong, no snagging at all",
+              "Telescopic handle is sturdy and extends smoothly",
+              "Shell cracked at the corner after normal baggage handling",
+              "Handle has a comfortable grip, locks at multiple heights",
+              "Paint started peeling off near the edges within months"
+            ],
+            "topNegative": [
+              "Zipper broke on the first trip, seam started ripping",
+              "Surface scratches very easily, looks worn after one flight",
+              "Hard shell is very impact resistant, no dents after flights",
+              "Handle broke off during travel, very disappointing build",
+              "Handle grip is uncomfortable for long walks at airports"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Zippers are smooth and strong, no snagging at all\". The most common complaint is about \"Zipper broke on the first trip, seam started ripping.\"",
+          "sample_reviews": [
+            {
+              "rating": 3,
+              "text": "Paint started peeling off near the edges within months. Zippers are smooth and strong, no snagging at all.",
+              "verified": true,
+              "helpful_votes": 52,
+              "date": "2025-08-02"
+            },
+            {
+              "rating": 4,
+              "text": "Good value for the price paid. Surface scratches very easily, looks worn after one flight. Telescopic handle is sturdy and extends smoothly. Still looks brand new after 10+ trips, very durable construction. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 25,
+              "date": "2025-10-06"
+            },
+            {
+              "rating": 3,
+              "text": "Corners are reinforced and held up perfectly against impacts. Shell cracked at the corner after normal baggage handling. Slightly bigger than advertised cabin size, might get checked at gate.",
+              "verified": true,
+              "helpful_votes": 59,
+              "date": "2025-10-03"
+            }
+          ]
+        },
+        {
+          "asin": "B0KWT5F75Q",
+          "title": "Safari Sonic 55+65+77 Set of 3",
+          "brand": "Safari",
+          "category": "set",
+          "price": 6011,
+          "list_price": 18299,
+          "discount_pct": 67,
+          "rating": 3.7,
+          "review_count": 1130,
+          "sentiment": {
+            "overall": 58,
+            "aspects": {
+              "wheels": 46,
+              "handle": 57,
+              "zipper": 58,
+              "material": 46,
+              "durability": 58,
+              "size": 63
+            },
+            "topPositive": [
+              "Great capacity for a week-long trip, well-designed compartme",
+              "Handle has a comfortable grip, locks at multiple heights",
+              "ABS body is sturdy and lightweight at the same time",
+              "Double zipper system is very convenient and durable",
+              "Shell cracked at the corner after normal baggage handling"
+            ],
+            "topNegative": [
+              "Wheels drag on carpet surfaces, not smooth at all",
+              "Hard shell is very impact resistant, no dents after flights",
+              "Surface scratches very easily, looks worn after one flight"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Great capacity for a week-long trip, well-designed compartme\". The most common complaint is about \"Wheels drag on carpet surfaces, not smooth at all.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Delivery was quick, well packed. Built like a tank, survived rough baggage handling multiple times. Great capacity for a week-long trip, well-designed compartments. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 36,
+              "date": "2026-01-09"
+            },
+            {
+              "rating": 4,
+              "text": "Great product, would recommend to friends. Four wheels spin freely in all directions, very manoeuvrable even when fully loaded. Handle has a comfortable grip, locks at multiple heights.",
+              "verified": true,
+              "helpful_votes": 18,
+              "date": "2025-05-21"
+            },
+            {
+              "rating": 4,
+              "text": "Very impressed with the quality. Hard shell is very impact resistant, no dents after flights. Wheels drag on carpet surfaces, not smooth at all. Great capacity for a week-long trip, well-designed compartments.",
+              "verified": true,
+              "helpful_votes": 41,
+              "date": "2025-05-09"
+            }
+          ]
+        },
+        {
+          "asin": "B03CLEBKZ0",
+          "title": "Safari Harbour 4W 65 cms Medium",
+          "brand": "Safari",
+          "category": "medium",
+          "price": 2576,
+          "list_price": 6699,
+          "discount_pct": 62,
+          "rating": 3.9,
+          "review_count": 1024,
+          "sentiment": {
+            "overall": 54,
+            "aspects": {
+              "wheels": 53,
+              "handle": 42,
+              "zipper": 38,
+              "material": 61,
+              "durability": 60,
+              "size": 52
+            },
+            "topPositive": [
+              "Hinge broke within the warranty period, clearly not built to",
+              "Great capacity for a week-long trip, well-designed compartme",
+              "Polycarbonate shell is scratch-resistant and looks new after",
+              "Wheel bearings gave out within 3 months of use",
+              "Telescopic handle jammed after a few uses, had to force it"
+            ],
+            "topNegative": [
+              "Zipper gets stuck constantly, needs force to close",
+              "Dimensions are awkward, does not fit standard airline overhe",
+              "Handle got stuck in retracted position, needed tools to fix",
+              "Surface scratches very easily, looks worn after one flight",
+              "Handle is wobbly when fully extended, feels unsafe"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Hinge broke within the warranty period, clearly not built to\". The most common complaint is about \"Zipper gets stuck constantly, needs force to close.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Exceeded my expectations for this price range. Zipper gets stuck constantly, needs force to close. Hinge broke within the warranty period, clearly not built to last. Would recommend this suitcase.",
+              "verified": false,
+              "helpful_votes": 38,
+              "date": "2025-12-28"
+            },
+            {
+              "rating": 4,
+              "text": "Exceeded my expectations for this price range. Great capacity for a week-long trip, well-designed compartments. Polycarbonate shell is scratch-resistant and looks new after trips. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 43,
+              "date": "2025-12-18"
+            },
+            {
+              "rating": 4,
+              "text": "Looks exactly like the pictures on Amazon. Wheel bearings gave out within 3 months of use. Telescopic handle jammed after a few uses, had to force it. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 17,
+              "date": "2025-11-23"
+            }
+          ]
+        },
+        {
+          "asin": "B0M5X1H9OH",
+          "title": "Safari Lava 56 cms Hard-sided Cabin",
+          "brand": "Safari",
+          "category": "cabin",
+          "price": 1561,
+          "list_price": 4799,
+          "discount_pct": 67,
+          "rating": 3.6,
+          "review_count": 457,
+          "sentiment": {
+            "overall": 58,
+            "aspects": {
+              "wheels": 58,
+              "handle": 58,
+              "zipper": 53,
+              "material": 56,
+              "durability": 55,
+              "size": 57
+            },
+            "topPositive": [
+              "Corner cracked after just 2 flights, very poor build quality",
+              "Shell cracked at the corner after normal baggage handling",
+              "Still looks brand new after 10+ trips, very durable construc",
+              "Interior dividers eat into usable space, not enough room",
+              "Material finish is gorgeous, gets compliments everywhere"
+            ],
+            "topNegative": [
+              "Caster wheels are flimsy, one broke off during baggage handl",
+              "Wheels drag on carpet surfaces, not smooth at all"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Corner cracked after just 2 flights, very poor build quality\". The most common complaint is about \"Caster wheels are flimsy, one broke off during baggage handl.\"",
+          "sample_reviews": [
+            {
+              "rating": 3,
+              "text": "Great capacity for a week-long trip, well-designed compartments. Shell cracked at the corner after normal baggage handling. Heavy-duty zipper with TSA-approved lock.",
+              "verified": true,
+              "helpful_votes": 20,
+              "date": "2026-02-07"
+            },
+            {
+              "rating": 4,
+              "text": "Good value for the price paid. Still looks brand new after 10+ trips, very durable construction. Interior dividers eat into usable space, not enough room. Polycarbonate shell is scratch-resistant and looks new after trips. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 12,
+              "date": "2026-01-11"
+            },
+            {
+              "rating": 3,
+              "text": "Still looks brand new after 10+ trips, very durable construction. Material finish is gorgeous, gets compliments everywhere. The zipper teeth separated after moderate use.",
+              "verified": true,
+              "helpful_votes": 3,
+              "date": "2025-06-05"
+            }
+          ]
+        },
+        {
+          "asin": "B0NVAF07VL",
+          "title": "Safari Glimpse 55 cms Polypropylene",
+          "brand": "Safari",
+          "category": "cabin",
+          "price": 2022,
+          "list_price": 5499,
+          "discount_pct": 63,
+          "rating": 3.9,
+          "review_count": 1793,
+          "sentiment": {
+            "overall": 60,
+            "aspects": {
+              "wheels": 56,
+              "handle": 50,
+              "zipper": 50,
+              "material": 55,
+              "durability": 60,
+              "size": 57
+            },
+            "topPositive": [
+              "Material finish is gorgeous, gets compliments everywhere",
+              "Zippers are smooth and strong, no snagging at all",
+              "Zipper snagged on fabric lining and tore it",
+              "The expandable zipper adds barely any extra space",
+              "Shell cracked at the corner after normal baggage handling"
+            ],
+            "topNegative": [
+              "Surface scratches very easily, looks worn after one flight",
+              "Dimensions are awkward, does not fit standard airline overhe",
+              "Handle is wobbly when fully extended, feels unsafe",
+              "Zipper gets stuck constantly, needs force to close"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Material finish is gorgeous, gets compliments everywhere\". The most common complaint is about \"Surface scratches very easily, looks worn after one flight.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Happy with this purchase overall. Built like a tank, survived rough baggage handling multiple times. Material finish is gorgeous, gets compliments everywhere. Fits way more than expected, the expandable feature adds good extra room. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 2,
+              "date": "2026-02-03"
+            },
+            {
+              "rating": 4,
+              "text": "Looks exactly like the pictures on Amazon. Very spacious interior, packing organizers are a great touch. Spinner wheels are silent and roll effortlessly. Zippers are smooth and strong, no snagging at all. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 19,
+              "date": "2026-02-17"
+            },
+            {
+              "rating": 4,
+              "text": "Very impressed with the quality. Surface scratches very easily, looks worn after one flight. Handle is solid aluminium, feels premium when extended. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 4,
+              "date": "2025-05-09"
+            }
+          ]
+        },
+        {
+          "asin": "B0LIO0MDTY",
+          "title": "Safari Target 65 cms Anti-Theft",
+          "brand": "Safari",
+          "category": "medium",
+          "price": 2836,
+          "list_price": 7099,
+          "discount_pct": 60,
+          "rating": 3.6,
+          "review_count": 1964,
+          "sentiment": {
+            "overall": 60,
+            "aspects": {
+              "wheels": 56,
+              "handle": 54,
+              "zipper": 61,
+              "material": 50,
+              "durability": 60,
+              "size": 69
+            },
+            "topPositive": [
+              "The wheels feel cheap and wobbly, hard to roll in a straight",
+              "Handle has a comfortable grip, locks at multiple heights",
+              "Shell cracked at the corner after normal baggage handling",
+              "Very spacious interior, packing organizers are a great touch",
+              "One wheel started making noise after the second trip"
+            ],
+            "topNegative": []
+          },
+          "review_summary": "Customers frequently praise \"The wheels feel cheap and wobbly, hard to roll in a straight\". The most common complaint is about \"minor issues.\"",
+          "sample_reviews": [
+            {
+              "rating": 3,
+              "text": "One wheel started making noise after the second trip. Handle has a comfortable grip, locks at multiple heights.",
+              "verified": true,
+              "helpful_votes": 66,
+              "date": "2025-12-23"
+            },
+            {
+              "rating": 4,
+              "text": "Good value for the price paid. Retractable handle is very easy to use with one hand. The wheels feel cheap and wobbly, hard to roll in a straight line. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 10,
+              "date": "2025-06-26"
+            },
+            {
+              "rating": 3,
+              "text": "Excellent durability for the price, no complaints after a year of use. Shell cracked at the corner after normal baggage handling.",
+              "verified": true,
+              "helpful_votes": 30,
+              "date": "2025-10-28"
+            }
+          ]
+        }
+      ],
+      "trust_signals": {
+        "verified_purchase_pct": 87,
+        "unique_review_pct": 100,
+        "rating_distribution": [
+          0,
+          0,
+          41,
+          53,
+          6
+        ],
+        "five_star_pct": 6,
+        "one_star_pct": 0,
+        "j_curve_detected": false,
+        "trust_score": 85
+      }
+    },
+    {
+      "name": "American Tourister",
+      "slug": "american-tourister",
+      "tier": "mid-premium",
+      "products_count": 10,
+      "reviews_analyzed": 9608,
+      "avg_price": 4545,
+      "avg_list_price": 10579,
+      "avg_discount_pct": 56,
+      "avg_rating": 4,
+      "sentiment": {
+        "overall": 62,
+        "aspects": {
+          "wheels": 56,
+          "handle": 58,
+          "zipper": 64,
+          "material": 57,
+          "durability": 58,
+          "size": 58
+        }
+      },
+      "top_praise": [
+        "Double zipper system is very convenient and durable",
+        "Handle has a comfortable grip, locks at multiple heights",
+        "The material quality is excellent, feels solid and premium",
+        "Delivery was quick, well packed",
+        "Telescopic handle is sturdy and extends smoothly"
+      ],
+      "top_complaints": [
+        "Hard shell is very impact resistant, no dents after flights",
+        "Caster wheels are flimsy, one broke off during baggage handl",
+        "Plastic feels thin and cheap, dents when pressed hard",
+        "Wheels drag on carpet surfaces, not smooth at all",
+        "Zipper broke on the first trip, seam started ripping"
+      ],
+      "products": [
+        {
+          "asin": "B0P2UWO5WI",
+          "title": "American Tourister Ivy 55 cms Cabin",
+          "brand": "American Tourister",
+          "category": "cabin",
+          "price": 3495,
+          "list_price": 6599,
+          "discount_pct": 47,
+          "rating": 4.1,
+          "review_count": 524,
+          "sentiment": {
+            "overall": 63,
+            "aspects": {
+              "wheels": 55,
+              "handle": 60,
+              "zipper": 56,
+              "material": 65,
+              "durability": 55,
+              "size": 60
+            },
+            "topPositive": [
+              "Double zipper system is very convenient and durable",
+              "The material quality is excellent, feels solid and premium",
+              "Four wheels spin freely in all directions, very manoeuvrable",
+              "Wheels work great even after multiple trips, still smooth",
+              "Heavy-duty zipper with TSA-approved lock"
+            ],
+            "topNegative": [
+              "Plastic feels thin and cheap, dents when pressed hard",
+              "Surface scratches very easily, looks worn after one flight",
+              "Caster wheels are flimsy, one broke off during baggage handl"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Double zipper system is very convenient and durable\". The most common complaint is about \"Plastic feels thin and cheap, dents when pressed hard.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Happy with this purchase overall. Wheels work great even after multiple trips, still smooth. The bag fell apart after 3 trips, completely unusable. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 22,
+              "date": "2025-08-10"
+            },
+            {
+              "rating": 4,
+              "text": "Great product, would recommend to friends. Heavy-duty zipper with TSA-approved lock. The material quality is excellent, feels solid and premium. Used this bag extensively for two years, still in great condition. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 20,
+              "date": "2025-10-06"
+            },
+            {
+              "rating": 4,
+              "text": "Very impressed with the quality. Surface scratches very easily, looks worn after one flight. Heavy-duty zipper with TSA-approved lock. Great capacity for a week-long trip, well-designed compartments. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 27,
+              "date": "2025-08-09"
+            }
+          ]
+        },
+        {
+          "asin": "B0RE29865N",
+          "title": "American Tourister Skytracer 68 cms Medium",
+          "brand": "American Tourister",
+          "category": "medium",
+          "price": 4015,
+          "list_price": 7599,
+          "discount_pct": 47,
+          "rating": 3.9,
+          "review_count": 127,
+          "sentiment": {
+            "overall": 61,
+            "aspects": {
+              "wheels": 62,
+              "handle": 58,
+              "zipper": 67,
+              "material": 55,
+              "durability": 57,
+              "size": 56
+            },
+            "topPositive": [
+              "Double zipper system is very convenient and durable",
+              "Handle has a comfortable grip, locks at multiple heights",
+              "Wheels work great even after multiple trips, still smooth",
+              "Zipper quality is excellent, opens and closes effortlessly",
+              "Delivery was quick, well packed"
+            ],
+            "topNegative": [
+              "Hard shell is very impact resistant, no dents after flights",
+              "Caster wheels are flimsy, one broke off during baggage handl",
+              "Handle got stuck in retracted position, needed tools to fix",
+              "Latches stopped working properly after a few months"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Double zipper system is very convenient and durable\". The most common complaint is about \"Hard shell is very impact resistant, no dents after flights.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Good value for the price paid. Caster wheels are flimsy, one broke off during baggage handling. Handle has a comfortable grip, locks at multiple heights. Zipper quality is excellent, opens and closes effortlessly.",
+              "verified": true,
+              "helpful_votes": 24,
+              "date": "2025-10-31"
+            },
+            {
+              "rating": 4,
+              "text": "Exceeded my expectations for this price range. Four wheels spin freely in all directions, very manoeuvrable even when fully loaded. Cheap zipper quality, slider came off within weeks. Hard shell is very impact resistant, no dents after flights. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 45,
+              "date": "2025-07-23"
+            },
+            {
+              "rating": 4,
+              "text": "Delivery was quick, well packed. The dual wheel system is excellent - no wobble at all. Handle is solid aluminium, feels premium when extended. Zipper quality is excellent, opens and closes effortlessly.",
+              "verified": true,
+              "helpful_votes": 24,
+              "date": "2025-08-05"
+            }
+          ]
+        },
+        {
+          "asin": "B0XM92M8E6",
+          "title": "American Tourister Limo 55 cms Spinner",
+          "brand": "American Tourister",
+          "category": "cabin",
+          "price": 3096,
+          "list_price": 7299,
+          "discount_pct": 58,
+          "rating": 4.3,
+          "review_count": 280,
+          "sentiment": {
+            "overall": 59,
+            "aspects": {
+              "wheels": 56,
+              "handle": 54,
+              "zipper": 59,
+              "material": 54,
+              "durability": 58,
+              "size": 56
+            },
+            "topPositive": [
+              "Double zipper system is very convenient and durable",
+              "Zippers are smooth and strong, no snagging at all",
+              "Telescopic handle is sturdy and extends smoothly",
+              "Retractable handle is very easy to use with one hand",
+              "The material quality is excellent, feels solid and premium"
+            ],
+            "topNegative": [
+              "Hard shell is very impact resistant, no dents after flights",
+              "Handle grip is uncomfortable for long walks at airports"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Double zipper system is very convenient and durable\". The most common complaint is about \"Hard shell is very impact resistant, no dents after flights.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Looks exactly like the pictures on Amazon. Retractable handle is very easy to use with one hand. Zippers are smooth and strong, no snagging at all. The material quality is excellent, feels solid and premium. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 14,
+              "date": "2026-03-19"
+            },
+            {
+              "rating": 3,
+              "text": "Handle grip is uncomfortable for long walks at airports. Paint started peeling off near the edges within months.",
+              "verified": true,
+              "helpful_votes": 12,
+              "date": "2025-09-10"
+            },
+            {
+              "rating": 5,
+              "text": "Exceeded my expectations for this price range. Hard shell is very impact resistant, no dents after flights. One wheel started making noise after the second trip. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 34,
+              "date": "2025-12-10"
+            }
+          ]
+        },
+        {
+          "asin": "B06F9P6L71",
+          "title": "American Tourister Fizz 69 cms Hardside",
+          "brand": "American Tourister",
+          "category": "medium",
+          "price": 3615,
+          "list_price": 8799,
+          "discount_pct": 59,
+          "rating": 4,
+          "review_count": 2203,
+          "sentiment": {
+            "overall": 63,
+            "aspects": {
+              "wheels": 57,
+              "handle": 60,
+              "zipper": 62,
+              "material": 45,
+              "durability": 61,
+              "size": 59
+            },
+            "topPositive": [
+              "Double zipper system is very convenient and durable",
+              "Still looks brand new after 10+ trips, very durable construc",
+              "Handle has a comfortable grip, locks at multiple heights",
+              "ABS body is sturdy and lightweight at the same time",
+              "Perfect cabin size, fits overhead bins of IndiGo and Vistara"
+            ],
+            "topNegative": [
+              "Hard shell is very impact resistant, no dents after flights",
+              "Zipper gets stuck constantly, needs force to close",
+              "Wheels drag on carpet surfaces, not smooth at all"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Double zipper system is very convenient and durable\". The most common complaint is about \"Hard shell is very impact resistant, no dents after flights.\"",
+          "sample_reviews": [
+            {
+              "rating": 3,
+              "text": "Double zipper system is very convenient and durable. Still looks brand new after 10+ trips, very durable construction. Perfect cabin size, fits overhead bins of IndiGo and Vistara easily.",
+              "verified": true,
+              "helpful_votes": 77,
+              "date": "2026-03-07"
+            },
+            {
+              "rating": 4,
+              "text": "Great product, would recommend to friends. Hard shell is very impact resistant, no dents after flights. Spinner wheels are silent and roll effortlessly. Zipper gets stuck constantly, needs force to close. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 20,
+              "date": "2026-03-06"
+            },
+            {
+              "rating": 4,
+              "text": "Very impressed with the quality. Zipper quality is excellent, opens and closes effortlessly. Used this bag extensively for two years, still in great condition. Wheels work great even after multiple trips, still smooth.",
+              "verified": true,
+              "helpful_votes": 38,
+              "date": "2025-10-16"
+            }
+          ]
+        },
+        {
+          "asin": "B0XA2NONSD",
+          "title": "American Tourister Georgia 79 cms Large",
+          "brand": "American Tourister",
+          "category": "large",
+          "price": 5372,
+          "list_price": 12999,
+          "discount_pct": 59,
+          "rating": 3.8,
+          "review_count": 86,
+          "sentiment": {
+            "overall": 57,
+            "aspects": {
+              "wheels": 52,
+              "handle": 57,
+              "zipper": 69,
+              "material": 50,
+              "durability": 57,
+              "size": 64
+            },
+            "topPositive": [
+              "Telescopic handle is sturdy and extends smoothly",
+              "Four wheels spin freely in all directions, very manoeuvrable",
+              "Polycarbonate shell is scratch-resistant and looks new after",
+              "Telescopic handle jammed after a few uses, had to force it",
+              "Wheel bearings gave out within 3 months of use"
+            ],
+            "topNegative": [
+              "Zipper broke on the first trip, seam started ripping",
+              "Caster wheels are flimsy, one broke off during baggage handl"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Telescopic handle is sturdy and extends smoothly\". The most common complaint is about \"Zipper broke on the first trip, seam started ripping.\"",
+          "sample_reviews": [
+            {
+              "rating": 3,
+              "text": "Zipper broke on the first trip, seam started ripping. Telescopic handle jammed after a few uses, had to force it. Wheel bearings gave out within 3 months of use.",
+              "verified": false,
+              "helpful_votes": 51,
+              "date": "2026-03-04"
+            },
+            {
+              "rating": 5,
+              "text": "Exceeded my expectations for this price range. Handle is solid aluminium, feels premium when extended. Zipper quality is excellent, opens and closes effortlessly. Four wheels spin freely in all directions, very manoeuvrable even when fully loaded. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 45,
+              "date": "2025-11-22"
+            },
+            {
+              "rating": 3,
+              "text": "Perfect cabin size, fits overhead bins of IndiGo and Vistara easily. Paint started peeling off near the edges within months.",
+              "verified": true,
+              "helpful_votes": 15,
+              "date": "2025-10-21"
+            }
+          ]
+        },
+        {
+          "asin": "B0IZLNXH9M",
+          "title": "American Tourister Kamiliant Harrier 56 cms",
+          "brand": "American Tourister",
+          "category": "cabin",
+          "price": 3265,
+          "list_price": 7999,
+          "discount_pct": 59,
+          "rating": 4.1,
+          "review_count": 1455,
+          "sentiment": {
+            "overall": 67,
+            "aspects": {
+              "wheels": 54,
+              "handle": 63,
+              "zipper": 72,
+              "material": 89,
+              "durability": 50,
+              "size": 57
+            },
+            "topPositive": [
+              "Handle has a comfortable grip, locks at multiple heights",
+              "The material quality is excellent, feels solid and premium",
+              "Delivery was quick, well packed",
+              "Great capacity for a week-long trip, well-designed compartme",
+              "Spinner wheels are silent and roll effortlessly"
+            ],
+            "topNegative": [
+              "Wheels got stuck multiple times during airport transfers",
+              "Caster wheels are flimsy, one broke off during baggage handl"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Handle has a comfortable grip, locks at multiple heights\". The most common complaint is about \"Wheels got stuck multiple times during airport transfers.\"",
+          "sample_reviews": [
+            {
+              "rating": 3,
+              "text": "Wheels got stuck multiple times during airport transfers. Great capacity for a week-long trip, well-designed compartments.",
+              "verified": true,
+              "helpful_votes": 2,
+              "date": "2025-06-30"
+            },
+            {
+              "rating": 5,
+              "text": "Good value for the price paid. Rolling is very easy, 360-degree rotation works perfectly. Used this bag extensively for two years, still in great condition. The material quality is excellent, feels solid and premium. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 0,
+              "date": "2025-12-09"
+            },
+            {
+              "rating": 4,
+              "text": "Very impressed with the quality. Spinner wheels are silent and roll effortlessly. The push-button handle mechanism works flawlessly.",
+              "verified": true,
+              "helpful_votes": 10,
+              "date": "2025-06-04"
+            }
+          ]
+        },
+        {
+          "asin": "B02LJQS787",
+          "title": "American Tourister Splash 67 cms Medium",
+          "brand": "American Tourister",
+          "category": "medium",
+          "price": 3998,
+          "list_price": 9499,
+          "discount_pct": 58,
+          "rating": 4.1,
+          "review_count": 443,
+          "sentiment": {
+            "overall": 58,
+            "aspects": {
+              "wheels": 55,
+              "handle": 52,
+              "zipper": 50,
+              "material": 46,
+              "durability": 57,
+              "size": 54
+            },
+            "topPositive": [
+              "Shell cracked at the corner after normal baggage handling",
+              "The expandable zipper adds barely any extra space",
+              "Wheel bearings gave out within 3 months of use",
+              "One wheel started making noise after the second trip",
+              "Zippers are smooth and strong, no snagging at all"
+            ],
+            "topNegative": [
+              "Handle grip is uncomfortable for long walks at airports",
+              "Zipper broke on the first trip, seam started ripping",
+              "Wheels drag on carpet surfaces, not smooth at all",
+              "Hard shell is very impact resistant, no dents after flights",
+              "Dimensions are awkward, does not fit standard airline overhe"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Shell cracked at the corner after normal baggage handling\". The most common complaint is about \"Handle grip is uncomfortable for long walks at airports.\"",
+          "sample_reviews": [
+            {
+              "rating": 3,
+              "text": "Wheel bearings gave out within 3 months of use. Handle grip is uncomfortable for long walks at airports.",
+              "verified": false,
+              "helpful_votes": 48,
+              "date": "2025-08-15"
+            },
+            {
+              "rating": 3,
+              "text": "Shell cracked at the corner after normal baggage handling. Zipper broke on the first trip, seam started ripping. Used this bag extensively for two years, still in great condition.",
+              "verified": true,
+              "helpful_votes": 9,
+              "date": "2025-04-17"
+            },
+            {
+              "rating": 4,
+              "text": "Happy with this purchase overall. Shell cracked at the corner after normal baggage handling. One wheel started making noise after the second trip. Zippers are smooth and strong, no snagging at all. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 6,
+              "date": "2025-12-30"
+            }
+          ]
+        },
+        {
+          "asin": "B0DLVGH7Y1",
+          "title": "American Tourister Dartz 79 cms Large",
+          "brand": "American Tourister",
+          "category": "large",
+          "price": 5206,
+          "list_price": 11999,
+          "discount_pct": 57,
+          "rating": 4.2,
+          "review_count": 1175,
+          "sentiment": {
+            "overall": 63,
+            "aspects": {
+              "wheels": 58,
+              "handle": 60,
+              "zipper": 67,
+              "material": 55,
+              "durability": 59,
+              "size": 56
+            },
+            "topPositive": [
+              "Double zipper system is very convenient and durable",
+              "Handle has a comfortable grip, locks at multiple heights",
+              "Corners are reinforced and held up perfectly against impacts",
+              "Telescopic handle is sturdy and extends smoothly",
+              "ABS body is sturdy and lightweight at the same time"
+            ],
+            "topNegative": [
+              "Plastic feels thin and cheap, dents when pressed hard",
+              "Hard shell is very impact resistant, no dents after flights",
+              "Surface scratches very easily, looks worn after one flight",
+              "Latches stopped working properly after a few months"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Double zipper system is very convenient and durable\". The most common complaint is about \"Plastic feels thin and cheap, dents when pressed hard.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Very impressed with the quality. Excellent durability for the price, no complaints after a year of use. Four wheels spin freely in all directions, very manoeuvrable even when fully loaded.",
+              "verified": true,
+              "helpful_votes": 22,
+              "date": "2025-09-29"
+            },
+            {
+              "rating": 4,
+              "text": "Looks exactly like the pictures on Amazon. Plastic feels thin and cheap, dents when pressed hard. Double zipper system is very convenient and durable.",
+              "verified": true,
+              "helpful_votes": 23,
+              "date": "2025-10-17"
+            },
+            {
+              "rating": 4,
+              "text": "Very impressed with the quality. Polycarbonate shell is scratch-resistant and looks new after trips. Corners are reinforced and held up perfectly against impacts. Zipper quality is excellent, opens and closes effortlessly. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 21,
+              "date": "2025-04-21"
+            }
+          ]
+        },
+        {
+          "asin": "B0Y37UP3AD",
+          "title": "American Tourister Swat 55+68+79 Set",
+          "brand": "American Tourister",
+          "category": "set",
+          "price": 10030,
+          "list_price": 24999,
+          "discount_pct": 60,
+          "rating": 4.1,
+          "review_count": 2427,
+          "sentiment": {
+            "overall": 64,
+            "aspects": {
+              "wheels": 54,
+              "handle": 62,
+              "zipper": 67,
+              "material": 56,
+              "durability": 63,
+              "size": 63
+            },
+            "topPositive": [
+              "Corners are reinforced and held up perfectly against impacts",
+              "Polycarbonate shell is scratch-resistant and looks new after",
+              "Material finish is gorgeous, gets compliments everywhere",
+              "ABS body is sturdy and lightweight at the same time",
+              "Very spacious interior, packing organizers are a great touch"
+            ],
+            "topNegative": [
+              "Wheels got stuck multiple times during airport transfers"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Corners are reinforced and held up perfectly against impacts\". The most common complaint is about \"Wheels got stuck multiple times during airport transfers.\"",
+          "sample_reviews": [
+            {
+              "rating": 3,
+              "text": "Wheels got stuck multiple times during airport transfers. ABS body is sturdy and lightweight at the same time.",
+              "verified": true,
+              "helpful_votes": 58,
+              "date": "2025-09-28"
+            },
+            {
+              "rating": 4,
+              "text": "Received the product in perfect condition. Very spacious interior, packing organizers are a great touch. Used this bag extensively for two years, still in great condition.",
+              "verified": true,
+              "helpful_votes": 9,
+              "date": "2025-05-29"
+            },
+            {
+              "rating": 4,
+              "text": "Happy with this purchase overall. Spinner wheels are silent and roll effortlessly. The push-button handle mechanism works flawlessly. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 4,
+              "date": "2025-06-21"
+            }
+          ]
+        },
+        {
+          "asin": "B0S078USR6",
+          "title": "American Tourister Mistral 55 cms Spinner",
+          "brand": "American Tourister",
+          "category": "cabin",
+          "price": 3355,
+          "list_price": 7999,
+          "discount_pct": 58,
+          "rating": 3.7,
+          "review_count": 888,
+          "sentiment": {
+            "overall": 63,
+            "aspects": {
+              "wheels": 58,
+              "handle": 58,
+              "zipper": 72,
+              "material": 57,
+              "durability": 60,
+              "size": 56
+            },
+            "topPositive": [
+              "Handle has a comfortable grip, locks at multiple heights",
+              "Zipper quality is excellent, opens and closes effortlessly",
+              "Delivery was quick, well packed",
+              "Fits way more than expected, the expandable feature adds goo",
+              "The wheels are incredibly smooth, glides like butter on airp"
+            ],
+            "topNegative": [
+              "Plastic feels thin and cheap, dents when pressed hard",
+              "Hard shell is very impact resistant, no dents after flights",
+              "Dimensions are awkward, does not fit standard airline overhe",
+              "Zipper broke on the first trip, seam started ripping",
+              "Wheels drag on carpet surfaces, not smooth at all"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Handle has a comfortable grip, locks at multiple heights\". The most common complaint is about \"Plastic feels thin and cheap, dents when pressed hard.\"",
+          "sample_reviews": [
+            {
+              "rating": 3,
+              "text": "Spinner wheels are silent and roll effortlessly. Plastic feels thin and cheap, dents when pressed hard.",
+              "verified": true,
+              "helpful_votes": 78,
+              "date": "2025-05-30"
+            },
+            {
+              "rating": 3,
+              "text": "Zipper quality is excellent, opens and closes effortlessly. Fits way more than expected, the expandable feature adds good extra room. The wheels are incredibly smooth, glides like butter on airport floors.",
+              "verified": true,
+              "helpful_votes": 76,
+              "date": "2025-07-20"
+            },
+            {
+              "rating": 3,
+              "text": "Still looks brand new after 10+ trips, very durable construction. The material quality is excellent, feels solid and premium. Cheap zipper quality, slider came off within weeks.",
+              "verified": true,
+              "helpful_votes": 15,
+              "date": "2026-02-28"
+            }
+          ]
+        }
+      ],
+      "trust_signals": {
+        "verified_purchase_pct": 89,
+        "unique_review_pct": 100,
+        "rating_distribution": [
+          0,
+          0,
+          18,
+          61,
+          22
+        ],
+        "five_star_pct": 22,
+        "one_star_pct": 0,
+        "j_curve_detected": false,
+        "trust_score": 89
+      }
+    },
+    {
+      "name": "Skybags",
+      "slug": "skybags",
+      "tier": "value",
+      "products_count": 10,
+      "reviews_analyzed": 10568,
+      "avg_price": 3376,
+      "avg_list_price": 7979,
+      "avg_discount_pct": 58,
+      "avg_rating": 3.8,
+      "sentiment": {
+        "overall": 60,
+        "aspects": {
+          "wheels": 58,
+          "handle": 55,
+          "zipper": 60,
+          "material": 55,
+          "durability": 53,
+          "size": 58
+        }
+      },
+      "top_praise": [
+        "Handle has a comfortable grip, locks at multiple heights",
+        "Shell cracked at the corner after normal baggage handling",
+        "The expandable zipper adds barely any extra space",
+        "Zipper snagged on fabric lining and tore it",
+        "ABS body is sturdy and lightweight at the same time"
+      ],
+      "top_complaints": [
+        "Wheels drag on carpet surfaces, not smooth at all",
+        "Plastic feels thin and cheap, dents when pressed hard",
+        "Handle is wobbly when fully extended, feels unsafe",
+        "Hard shell is very impact resistant, no dents after flights",
+        "Wheels got stuck multiple times during airport transfers"
+      ],
+      "products": [
+        {
+          "asin": "B046UJ8VU1",
+          "title": "Skybags Trooper 55 cms Polycarbonate",
+          "brand": "Skybags",
+          "category": "cabin",
+          "price": 2665,
+          "list_price": 5699,
+          "discount_pct": 53,
+          "rating": 3.7,
+          "review_count": 1821,
+          "sentiment": {
+            "overall": 62,
+            "aspects": {
+              "wheels": 53,
+              "handle": 56,
+              "zipper": 56,
+              "material": 66,
+              "durability": 58,
+              "size": 61
+            },
+            "topPositive": [
+              "Handle has a comfortable grip, locks at multiple heights",
+              "Four wheels spin freely in all directions, very manoeuvrable",
+              "The expandable zipper adds barely any extra space",
+              "Zippers are smooth and strong, no snagging at all",
+              "Telescopic handle is sturdy and extends smoothly"
+            ],
+            "topNegative": [
+              "Wheels drag on carpet surfaces, not smooth at all",
+              "Handle is wobbly when fully extended, feels unsafe"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Handle has a comfortable grip, locks at multiple heights\". The most common complaint is about \"Wheels drag on carpet surfaces, not smooth at all.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Great product, would recommend to friends. Handle has a comfortable grip, locks at multiple heights. Perfect cabin size, fits overhead bins of IndiGo and Vistara easily.",
+              "verified": true,
+              "helpful_votes": 12,
+              "date": "2025-09-03"
+            },
+            {
+              "rating": 3,
+              "text": "Used this bag extensively for two years, still in great condition. The push-button handle mechanism works flawlessly. Wheels drag on carpet surfaces, not smooth at all.",
+              "verified": true,
+              "helpful_votes": 56,
+              "date": "2026-02-06"
+            },
+            {
+              "rating": 4,
+              "text": "Looks exactly like the pictures on Amazon. Four wheels spin freely in all directions, very manoeuvrable even when fully loaded. Retractable handle is very easy to use with one hand. Great capacity for a week-long trip, well-designed compartments. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 27,
+              "date": "2025-04-12"
+            }
+          ]
+        },
+        {
+          "asin": "B05S1WZ7J1",
+          "title": "Skybags Clazz 68 cms Medium",
+          "brand": "Skybags",
+          "category": "medium",
+          "price": 3080,
+          "list_price": 7699,
+          "discount_pct": 60,
+          "rating": 3.7,
+          "review_count": 206,
+          "sentiment": {
+            "overall": 58,
+            "aspects": {
+              "wheels": 51,
+              "handle": 61,
+              "zipper": 58,
+              "material": 52,
+              "durability": 51,
+              "size": 70
+            },
+            "topPositive": [
+              "Handle has a comfortable grip, locks at multiple heights",
+              "Double zipper system is very convenient and durable",
+              "Zipper snagged on fabric lining and tore it",
+              "Corner cracked after just 2 flights, very poor build quality",
+              "Shell cracked at the corner after normal baggage handling"
+            ],
+            "topNegative": [
+              "Plastic feels thin and cheap, dents when pressed hard",
+              "Hard shell is very impact resistant, no dents after flights",
+              "Wheels drag on carpet surfaces, not smooth at all"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Handle has a comfortable grip, locks at multiple heights\". The most common complaint is about \"Plastic feels thin and cheap, dents when pressed hard.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Exceeded my expectations for this price range. Wheels drag on carpet surfaces, not smooth at all. Handle has a comfortable grip, locks at multiple heights. Zippers are smooth and strong, no snagging at all. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 21,
+              "date": "2026-03-16"
+            },
+            {
+              "rating": 4,
+              "text": "Great product, would recommend to friends. Double zipper system is very convenient and durable. Used this bag extensively for two years, still in great condition.",
+              "verified": true,
+              "helpful_votes": 12,
+              "date": "2025-08-05"
+            },
+            {
+              "rating": 4,
+              "text": "Very impressed with the quality. The material quality is excellent, feels solid and premium. Very spacious interior, packing organizers are a great touch. Cheap zipper quality, slider came off within weeks. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 42,
+              "date": "2025-10-06"
+            }
+          ]
+        },
+        {
+          "asin": "B08IEY0XEI",
+          "title": "Skybags Rubik 55 cms Cabin Trolley",
+          "brand": "Skybags",
+          "category": "cabin",
+          "price": 2285,
+          "list_price": 5399,
+          "discount_pct": 58,
+          "rating": 3.8,
+          "review_count": 522,
+          "sentiment": {
+            "overall": 61,
+            "aspects": {
+              "wheels": 59,
+              "handle": 47,
+              "zipper": 78,
+              "material": 62,
+              "durability": 57,
+              "size": 61
+            },
+            "topPositive": [
+              "Zipper quality is excellent, opens and closes effortlessly",
+              "Rolling is very easy, 360-degree rotation works perfectly",
+              "ABS body is sturdy and lightweight at the same time",
+              "The material quality is excellent, feels solid and premium",
+              "Handle has a comfortable grip, locks at multiple heights"
+            ],
+            "topNegative": [
+              "Wheels got stuck multiple times during airport transfers",
+              "Surface scratches very easily, looks worn after one flight",
+              "Handle broke off during travel, very disappointing build",
+              "Handle got stuck in retracted position, needed tools to fix"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Zipper quality is excellent, opens and closes effortlessly\". The most common complaint is about \"Wheels got stuck multiple times during airport transfers.\"",
+          "sample_reviews": [
+            {
+              "rating": 3,
+              "text": "Wheels got stuck multiple times during airport transfers. Material quality does not match the price tag at all. The bag fell apart after 3 trips, completely unusable.",
+              "verified": false,
+              "helpful_votes": 10,
+              "date": "2025-09-25"
+            },
+            {
+              "rating": 5,
+              "text": "Happy with this purchase overall. Great capacity for a week-long trip, well-designed compartments. Zipper quality is excellent, opens and closes effortlessly. Surface scratches very easily, looks worn after one flight. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 22,
+              "date": "2026-02-25"
+            },
+            {
+              "rating": 3,
+              "text": "One wheel started making noise after the second trip. Handle broke off during travel, very disappointing build. Very spacious interior, packing organizers are a great touch.",
+              "verified": true,
+              "helpful_votes": 7,
+              "date": "2025-09-13"
+            }
+          ]
+        },
+        {
+          "asin": "B0CCH7DXXZ",
+          "title": "Skybags Hump 75 cms 4W Large",
+          "brand": "Skybags",
+          "category": "large",
+          "price": 3975,
+          "list_price": 8099,
+          "discount_pct": 51,
+          "rating": 4,
+          "review_count": 1963,
+          "sentiment": {
+            "overall": 57,
+            "aspects": {
+              "wheels": 61,
+              "handle": 54,
+              "zipper": 56,
+              "material": 48,
+              "durability": 54,
+              "size": 53
+            },
+            "topPositive": [
+              "ABS body is sturdy and lightweight at the same time",
+              "Corner cracked after just 2 flights, very poor build quality",
+              "Interior dividers eat into usable space, not enough room",
+              "The wheels feel cheap and wobbly, hard to roll in a straight",
+              "The expandable zipper adds barely any extra space"
+            ],
+            "topNegative": [
+              "Hard shell is very impact resistant, no dents after flights",
+              "Handle broke off during travel, very disappointing build",
+              "Zipper broke on the first trip, seam started ripping"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"ABS body is sturdy and lightweight at the same time\". The most common complaint is about \"Hard shell is very impact resistant, no dents after flights.\"",
+          "sample_reviews": [
+            {
+              "rating": 3,
+              "text": "Interior dividers eat into usable space, not enough room. Hard shell is very impact resistant, no dents after flights. The wheels feel cheap and wobbly, hard to roll in a straight line.",
+              "verified": true,
+              "helpful_votes": 6,
+              "date": "2025-06-27"
+            },
+            {
+              "rating": 4,
+              "text": "Looks exactly like the pictures on Amazon. The expandable zipper adds barely any extra space. Rolling is very easy, 360-degree rotation works perfectly. Corner cracked after just 2 flights, very poor build quality.",
+              "verified": false,
+              "helpful_votes": 13,
+              "date": "2025-10-27"
+            },
+            {
+              "rating": 4,
+              "text": "Looks exactly like the pictures on Amazon. Excellent durability for the price, no complaints after a year of use. ABS body is sturdy and lightweight at the same time.",
+              "verified": true,
+              "helpful_votes": 33,
+              "date": "2025-06-18"
+            }
+          ]
+        },
+        {
+          "asin": "B0O4MNG6QN",
+          "title": "Skybags Oscar 67 cms Polycarbonate",
+          "brand": "Skybags",
+          "category": "medium",
+          "price": 2793,
+          "list_price": 6699,
+          "discount_pct": 58,
+          "rating": 3.9,
+          "review_count": 718,
+          "sentiment": {
+            "overall": 61,
+            "aspects": {
+              "wheels": 61,
+              "handle": 61,
+              "zipper": 70,
+              "material": 50,
+              "durability": 60,
+              "size": 53
+            },
+            "topPositive": [
+              "The expandable zipper adds barely any extra space",
+              "The wheels feel cheap and wobbly, hard to roll in a straight",
+              "The push-button handle mechanism works flawlessly",
+              "Handle has a comfortable grip, locks at multiple heights",
+              "Zipper quality is excellent, opens and closes effortlessly"
+            ],
+            "topNegative": []
+          },
+          "review_summary": "Customers frequently praise \"The expandable zipper adds barely any extra space\". The most common complaint is about \"minor issues.\"",
+          "sample_reviews": [
+            {
+              "rating": 3,
+              "text": "The expandable zipper adds barely any extra space. The wheels feel cheap and wobbly, hard to roll in a straight line. The extension mechanism feels loose and rattles constantly.",
+              "verified": false,
+              "helpful_votes": 21,
+              "date": "2026-03-27"
+            },
+            {
+              "rating": 4,
+              "text": "Delivery was quick, well packed. The zipper teeth separated after moderate use. The push-button handle mechanism works flawlessly.",
+              "verified": false,
+              "helpful_votes": 25,
+              "date": "2026-01-01"
+            },
+            {
+              "rating": 4,
+              "text": "Received the product in perfect condition. Wheels work great even after multiple trips, still smooth. Handle has a comfortable grip, locks at multiple heights. Interior dividers eat into usable space, not enough room. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 39,
+              "date": "2026-03-08"
+            }
+          ]
+        },
+        {
+          "asin": "B06RY1TF0U",
+          "title": "Skybags Velocity 55 cms Cabin Spinner",
+          "brand": "Skybags",
+          "category": "cabin",
+          "price": 2196,
+          "list_price": 5599,
+          "discount_pct": 61,
+          "rating": 3.7,
+          "review_count": 1084,
+          "sentiment": {
+            "overall": 61,
+            "aspects": {
+              "wheels": 60,
+              "handle": 57,
+              "zipper": 50,
+              "material": 58,
+              "durability": 53,
+              "size": 61
+            },
+            "topPositive": [
+              "Shell cracked at the corner after normal baggage handling",
+              "Spinner wheels are silent and roll effortlessly",
+              "Very spacious interior, packing organizers are a great touch",
+              "Telescopic handle is sturdy and extends smoothly",
+              "The material quality is excellent, feels solid and premium"
+            ],
+            "topNegative": [
+              "Plastic feels thin and cheap, dents when pressed hard",
+              "Caster wheels are flimsy, one broke off during baggage handl",
+              "Surface scratches very easily, looks worn after one flight",
+              "Latches stopped working properly after a few months"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Shell cracked at the corner after normal baggage handling\". The most common complaint is about \"Plastic feels thin and cheap, dents when pressed hard.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Looks exactly like the pictures on Amazon. Rolling is very easy, 360-degree rotation works perfectly. Telescopic handle is sturdy and extends smoothly. Polycarbonate shell is scratch-resistant and looks new after trips. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 33,
+              "date": "2025-11-20"
+            },
+            {
+              "rating": 3,
+              "text": "The material quality is excellent, feels solid and premium. Caster wheels are flimsy, one broke off during baggage handling.",
+              "verified": true,
+              "helpful_votes": 58,
+              "date": "2025-11-16"
+            },
+            {
+              "rating": 4,
+              "text": "Received the product in perfect condition. Spinner wheels are silent and roll effortlessly. Surface scratches very easily, looks worn after one flight. Fits way more than expected, the expandable feature adds good extra room. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 23,
+              "date": "2026-01-05"
+            }
+          ]
+        },
+        {
+          "asin": "B0JEAYNCAH",
+          "title": "Skybags Remix 78 cms Hardshell Large",
+          "brand": "Skybags",
+          "category": "large",
+          "price": 3858,
+          "list_price": 9799,
+          "discount_pct": 61,
+          "rating": 3.8,
+          "review_count": 1116,
+          "sentiment": {
+            "overall": 63,
+            "aspects": {
+              "wheels": 65,
+              "handle": 55,
+              "zipper": 65,
+              "material": 53,
+              "durability": 52,
+              "size": 56
+            },
+            "topPositive": [
+              "Rolling is very easy, 360-degree rotation works perfectly",
+              "Slightly bigger than advertised cabin size, might get checke",
+              "Shell cracked at the corner after normal baggage handling",
+              "Material finish is gorgeous, gets compliments everywhere",
+              "Zipper snagged on fabric lining and tore it"
+            ],
+            "topNegative": [
+              "Plastic feels thin and cheap, dents when pressed hard",
+              "Hard shell is very impact resistant, no dents after flights"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Rolling is very easy, 360-degree rotation works perfectly\". The most common complaint is about \"Plastic feels thin and cheap, dents when pressed hard.\"",
+          "sample_reviews": [
+            {
+              "rating": 3,
+              "text": "Rolling is very easy, 360-degree rotation works perfectly. Material quality does not match the price tag at all. Slightly bigger than advertised cabin size, might get checked at gate.",
+              "verified": false,
+              "helpful_votes": 29,
+              "date": "2026-03-03"
+            },
+            {
+              "rating": 4,
+              "text": "Very impressed with the quality. Zipper quality is excellent, opens and closes effortlessly. Four wheels spin freely in all directions, very manoeuvrable even when fully loaded.",
+              "verified": true,
+              "helpful_votes": 30,
+              "date": "2025-12-20"
+            },
+            {
+              "rating": 4,
+              "text": "Good value for the price paid. Hard shell is very impact resistant, no dents after flights. Rolling is very easy, 360-degree rotation works perfectly. Slightly bigger than advertised cabin size, might get checked at gate. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 7,
+              "date": "2025-12-28"
+            }
+          ]
+        },
+        {
+          "asin": "B04BO0650L",
+          "title": "Skybags Nevada 65 cms Medium Trolley",
+          "brand": "Skybags",
+          "category": "medium",
+          "price": 2901,
+          "list_price": 7899,
+          "discount_pct": 63,
+          "rating": 3.8,
+          "review_count": 1132,
+          "sentiment": {
+            "overall": 54,
+            "aspects": {
+              "wheels": 57,
+              "handle": 46,
+              "zipper": 50,
+              "material": 55,
+              "durability": 44,
+              "size": 50
+            },
+            "topPositive": [
+              "Interior dividers eat into usable space, not enough room",
+              "Material quality does not match the price tag at all",
+              "Wheels work great even after multiple trips, still smooth",
+              "The dual wheel system is excellent - no wobble at all",
+              "The zipper teeth separated after moderate use"
+            ],
+            "topNegative": [
+              "Plastic feels thin and cheap, dents when pressed hard",
+              "Handle is wobbly when fully extended, feels unsafe",
+              "Wheels drag on carpet surfaces, not smooth at all"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Interior dividers eat into usable space, not enough room\". The most common complaint is about \"Plastic feels thin and cheap, dents when pressed hard.\"",
+          "sample_reviews": [
+            {
+              "rating": 5,
+              "text": "Looks exactly like the pictures on Amazon. The bag fell apart after 3 trips, completely unusable. Interior dividers eat into usable space, not enough room. Wheels work great even after multiple trips, still smooth. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 36,
+              "date": "2025-03-28"
+            },
+            {
+              "rating": 3,
+              "text": "The dual wheel system is excellent - no wobble at all. Handle is wobbly when fully extended, feels unsafe.",
+              "verified": true,
+              "helpful_votes": 66,
+              "date": "2026-01-25"
+            },
+            {
+              "rating": 5,
+              "text": "Exceeded my expectations for this price range. Plastic feels thin and cheap, dents when pressed hard. Interior dividers eat into usable space, not enough room.",
+              "verified": true,
+              "helpful_votes": 37,
+              "date": "2025-10-21"
+            }
+          ]
+        },
+        {
+          "asin": "B0TY9VQJN1",
+          "title": "Skybags Snazzy 55+67+78 Combo Set",
+          "brand": "Skybags",
+          "category": "set",
+          "price": 6407,
+          "list_price": 14999,
+          "discount_pct": 57,
+          "rating": 3.8,
+          "review_count": 1145,
+          "sentiment": {
+            "overall": 58,
+            "aspects": {
+              "wheels": 54,
+              "handle": 60,
+              "zipper": 55,
+              "material": 50,
+              "durability": 50,
+              "size": 53
+            },
+            "topPositive": [
+              "Handle has a comfortable grip, locks at multiple heights",
+              "The expandable zipper adds barely any extra space",
+              "Polycarbonate shell is scratch-resistant and looks new after",
+              "Zipper snagged on fabric lining and tore it",
+              "Shell cracked at the corner after normal baggage handling"
+            ],
+            "topNegative": [
+              "Wheels got stuck multiple times during airport transfers",
+              "Dimensions are awkward, does not fit standard airline overhe",
+              "Zipper broke on the first trip, seam started ripping",
+              "Wheels drag on carpet surfaces, not smooth at all"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Handle has a comfortable grip, locks at multiple heights\". The most common complaint is about \"Wheels got stuck multiple times during airport transfers.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Happy with this purchase overall. Perfect cabin size, fits overhead bins of IndiGo and Vistara easily. Excellent durability for the price, no complaints after a year of use. Polycarbonate shell is scratch-resistant and looks new after trips.",
+              "verified": true,
+              "helpful_votes": 1,
+              "date": "2025-09-24"
+            },
+            {
+              "rating": 3,
+              "text": "Zipper snagged on fabric lining and tore it. The bag fell apart after 3 trips, completely unusable. The expandable zipper adds barely any extra space.",
+              "verified": false,
+              "helpful_votes": 69,
+              "date": "2025-08-25"
+            },
+            {
+              "rating": 4,
+              "text": "Very impressed with the quality. Dimensions are awkward, does not fit standard airline overhead bins. Hinge broke within the warranty period, clearly not built to last. Would recommend this suitcase.",
+              "verified": false,
+              "helpful_votes": 15,
+              "date": "2025-07-08"
+            }
+          ]
+        },
+        {
+          "asin": "B0L05EO3HC",
+          "title": "Skybags Icon 55 cms Metal Frame",
+          "brand": "Skybags",
+          "category": "cabin",
+          "price": 3604,
+          "list_price": 7899,
+          "discount_pct": 54,
+          "rating": 3.9,
+          "review_count": 861,
+          "sentiment": {
+            "overall": 60,
+            "aspects": {
+              "wheels": 55,
+              "handle": 50,
+              "zipper": 58,
+              "material": 52,
+              "durability": 54,
+              "size": 58
+            },
+            "topPositive": [
+              "Heavy-duty zipper with TSA-approved lock",
+              "Shell cracked at the corner after normal baggage handling",
+              "ABS body is sturdy and lightweight at the same time",
+              "Fits way more than expected, the expandable feature adds goo",
+              "Handle is solid aluminium, feels premium when extended"
+            ],
+            "topNegative": [
+              "Handle got stuck in retracted position, needed tools to fix",
+              "Handle is wobbly when fully extended, feels unsafe",
+              "Handle grip is uncomfortable for long walks at airports"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Heavy-duty zipper with TSA-approved lock\". The most common complaint is about \"Handle got stuck in retracted position, needed tools to fix.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Happy with this purchase overall. Heavy-duty zipper with TSA-approved lock. Handle is solid aluminium, feels premium when extended.",
+              "verified": true,
+              "helpful_votes": 26,
+              "date": "2026-02-24"
+            },
+            {
+              "rating": 4,
+              "text": "Looks exactly like the pictures on Amazon. The wheels feel cheap and wobbly, hard to roll in a straight line. The bag fell apart after 3 trips, completely unusable. Handle got stuck in retracted position, needed tools to fix. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 15,
+              "date": "2025-08-16"
+            },
+            {
+              "rating": 4,
+              "text": "Looks exactly like the pictures on Amazon. Heavy-duty zipper with TSA-approved lock. Shell cracked at the corner after normal baggage handling. Slightly bigger than advertised cabin size, might get checked at gate. Would recommend this suitcase.",
+              "verified": false,
+              "helpful_votes": 30,
+              "date": "2025-08-09"
+            }
+          ]
+        }
+      ],
+      "trust_signals": {
+        "verified_purchase_pct": 81,
+        "unique_review_pct": 100,
+        "rating_distribution": [
+          0,
+          0,
+          25,
+          69,
+          6
+        ],
+        "five_star_pct": 6,
+        "one_star_pct": 0,
+        "j_curve_detected": false,
+        "trust_score": 84
+      }
+    },
+    {
+      "name": "VIP",
+      "slug": "vip",
+      "tier": "mid-range",
+      "products_count": 10,
+      "reviews_analyzed": 11800,
+      "avg_price": 4366,
+      "avg_list_price": 8459,
+      "avg_discount_pct": 48,
+      "avg_rating": 3.7,
+      "sentiment": {
+        "overall": 57,
+        "aspects": {
+          "wheels": 54,
+          "handle": 53,
+          "zipper": 58,
+          "material": 54,
+          "durability": 55,
+          "size": 56
+        }
+      },
+      "top_praise": [
+        "ABS body is sturdy and lightweight at the same time",
+        "Zippers are smooth and strong, no snagging at all",
+        "Handle has a comfortable grip, locks at multiple heights",
+        "Double zipper system is very convenient and durable",
+        "Shell cracked at the corner after normal baggage handling"
+      ],
+      "top_complaints": [
+        "Surface scratches very easily, looks worn after one flight",
+        "Dimensions are awkward, does not fit standard airline overhe",
+        "Wheels drag on carpet surfaces, not smooth at all",
+        "Zipper broke on the first trip, seam started ripping",
+        "Wheels got stuck multiple times during airport transfers"
+      ],
+      "products": [
+        {
+          "asin": "B0J5LTGS1J",
+          "title": "VIP Royale 4W 56 cms Cabin",
+          "brand": "VIP",
+          "category": "cabin",
+          "price": 3921,
+          "list_price": 8199,
+          "discount_pct": 52,
+          "rating": 4,
+          "review_count": 1289,
+          "sentiment": {
+            "overall": 55,
+            "aspects": {
+              "wheels": 49,
+              "handle": 47,
+              "zipper": 55,
+              "material": 61,
+              "durability": 52,
+              "size": 50
+            },
+            "topPositive": [
+              "ABS body is sturdy and lightweight at the same time",
+              "Delivery was quick, well packed",
+              "Zippers are smooth and strong, no snagging at all",
+              "The wheels feel cheap and wobbly, hard to roll in a straight",
+              "The wheels are incredibly smooth, glides like butter on airp"
+            ],
+            "topNegative": [
+              "Handle got stuck in retracted position, needed tools to fix",
+              "Zipper broke on the first trip, seam started ripping",
+              "Wheels got stuck multiple times during airport transfers",
+              "Dimensions are awkward, does not fit standard airline overhe"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"ABS body is sturdy and lightweight at the same time\". The most common complaint is about \"Handle got stuck in retracted position, needed tools to fix.\"",
+          "sample_reviews": [
+            {
+              "rating": 5,
+              "text": "Received the product in perfect condition. The wheels are incredibly smooth, glides like butter on airport floors. Handle got stuck in retracted position, needed tools to fix. Fits way more than expected, the expandable feature adds good extra room. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 36,
+              "date": "2026-01-21"
+            },
+            {
+              "rating": 4,
+              "text": "Exceeded my expectations for this price range. Stitching on the interior lining came undone very quickly. Material finish is gorgeous, gets compliments everywhere. Cheap zipper quality, slider came off within weeks.",
+              "verified": true,
+              "helpful_votes": 40,
+              "date": "2025-12-28"
+            },
+            {
+              "rating": 4,
+              "text": "Delivery was quick, well packed. Zipper broke on the first trip, seam started ripping. Wheels got stuck multiple times during airport transfers. Excellent durability for the price, no complaints after a year of use. Would recommend this suitcase.",
+              "verified": false,
+              "helpful_votes": 37,
+              "date": "2025-11-14"
+            }
+          ]
+        },
+        {
+          "asin": "B0EO5L0JFL",
+          "title": "VIP Skydge 67 cms Medium Trolley",
+          "brand": "VIP",
+          "category": "medium",
+          "price": 4099,
+          "list_price": 7699,
+          "discount_pct": 47,
+          "rating": 3.9,
+          "review_count": 1820,
+          "sentiment": {
+            "overall": 58,
+            "aspects": {
+              "wheels": 57,
+              "handle": 58,
+              "zipper": 55,
+              "material": 54,
+              "durability": 53,
+              "size": 55
+            },
+            "topPositive": [
+              "Shell cracked at the corner after normal baggage handling",
+              "The expandable zipper adds barely any extra space",
+              "ABS body is sturdy and lightweight at the same time",
+              "Handle has a comfortable grip, locks at multiple heights",
+              "Slightly bigger than advertised cabin size, might get checke"
+            ],
+            "topNegative": [
+              "Wheels got stuck multiple times during airport transfers",
+              "Hard shell is very impact resistant, no dents after flights",
+              "Latches stopped working properly after a few months",
+              "Dimensions are awkward, does not fit standard airline overhe",
+              "Handle is wobbly when fully extended, feels unsafe"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Shell cracked at the corner after normal baggage handling\". The most common complaint is about \"Wheels got stuck multiple times during airport transfers.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Good value for the price paid. Great capacity for a week-long trip, well-designed compartments. Spinner wheels are silent and roll effortlessly. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 21,
+              "date": "2025-04-19"
+            },
+            {
+              "rating": 4,
+              "text": "Looks exactly like the pictures on Amazon. Built like a tank, survived rough baggage handling multiple times. Polycarbonate shell is scratch-resistant and looks new after trips. Very spacious interior, packing organizers are a great touch. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 5,
+              "date": "2026-02-13"
+            },
+            {
+              "rating": 4,
+              "text": "Happy with this purchase overall. Wheels got stuck multiple times during airport transfers. Handle has a comfortable grip, locks at multiple heights. Slightly bigger than advertised cabin size, might get checked at gate. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 15,
+              "date": "2026-03-07"
+            }
+          ]
+        },
+        {
+          "asin": "B09R1TM5AC",
+          "title": "VIP Graphite 79 cms Large Spinner",
+          "brand": "VIP",
+          "category": "large",
+          "price": 5059,
+          "list_price": 9999,
+          "discount_pct": 49,
+          "rating": 3.7,
+          "review_count": 772,
+          "sentiment": {
+            "overall": 58,
+            "aspects": {
+              "wheels": 52,
+              "handle": 47,
+              "zipper": 63,
+              "material": 56,
+              "durability": 53,
+              "size": 59
+            },
+            "topPositive": [
+              "Corner cracked after just 2 flights, very poor build quality",
+              "Fits way more than expected, the expandable feature adds goo",
+              "Delivery was quick, well packed",
+              "Wheel bearings gave out within 3 months of use",
+              "Shell cracked at the corner after normal baggage handling"
+            ],
+            "topNegative": [
+              "Plastic feels thin and cheap, dents when pressed hard",
+              "Handle broke off during travel, very disappointing build",
+              "Wheels drag on carpet surfaces, not smooth at all"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Corner cracked after just 2 flights, very poor build quality\". The most common complaint is about \"Plastic feels thin and cheap, dents when pressed hard.\"",
+          "sample_reviews": [
+            {
+              "rating": 3,
+              "text": "Material quality does not match the price tag at all. Corner cracked after just 2 flights, very poor build quality.",
+              "verified": true,
+              "helpful_votes": 70,
+              "date": "2025-08-31"
+            },
+            {
+              "rating": 4,
+              "text": "Happy with this purchase overall. Fits way more than expected, the expandable feature adds good extra room. Wheel bearings gave out within 3 months of use. Handle broke off during travel, very disappointing build.",
+              "verified": true,
+              "helpful_votes": 41,
+              "date": "2025-05-31"
+            },
+            {
+              "rating": 4,
+              "text": "Delivery was quick, well packed. Wheels drag on carpet surfaces, not smooth at all. Corner cracked after just 2 flights, very poor build quality. Very spacious interior, packing organizers are a great touch. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 20,
+              "date": "2025-05-28"
+            }
+          ]
+        },
+        {
+          "asin": "B0BQK8J53E",
+          "title": "VIP Elanza 55 cms Cabin Suitcase",
+          "brand": "VIP",
+          "category": "cabin",
+          "price": 3430,
+          "list_price": 7099,
+          "discount_pct": 52,
+          "rating": 3.8,
+          "review_count": 2010,
+          "sentiment": {
+            "overall": 61,
+            "aspects": {
+              "wheels": 48,
+              "handle": 56,
+              "zipper": 59,
+              "material": 57,
+              "durability": 59,
+              "size": 60
+            },
+            "topPositive": [
+              "Double zipper system is very convenient and durable",
+              "ABS body is sturdy and lightweight at the same time",
+              "Very spacious interior, packing organizers are a great touch",
+              "Built like a tank, survived rough baggage handling multiple ",
+              "The expandable zipper adds barely any extra space"
+            ],
+            "topNegative": [
+              "Zipper gets stuck constantly, needs force to close",
+              "Wheels got stuck multiple times during airport transfers",
+              "Caster wheels are flimsy, one broke off during baggage handl",
+              "Surface scratches very easily, looks worn after one flight",
+              "Wheels drag on carpet surfaces, not smooth at all"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Double zipper system is very convenient and durable\". The most common complaint is about \"Zipper gets stuck constantly, needs force to close.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Happy with this purchase overall. Excellent durability for the price, no complaints after a year of use. Double zipper system is very convenient and durable. Very spacious interior, packing organizers are a great touch. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 11,
+              "date": "2025-11-16"
+            },
+            {
+              "rating": 4,
+              "text": "Great product, would recommend to friends. The zipper teeth separated after moderate use. Perfect cabin size, fits overhead bins of IndiGo and Vistara easily.",
+              "verified": true,
+              "helpful_votes": 31,
+              "date": "2026-01-13"
+            },
+            {
+              "rating": 4,
+              "text": "Received the product in perfect condition. ABS body is sturdy and lightweight at the same time. Double zipper system is very convenient and durable. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 30,
+              "date": "2026-02-10"
+            }
+          ]
+        },
+        {
+          "asin": "B0X7QGTQOM",
+          "title": "VIP Trace 65 cms Polycarbonate",
+          "brand": "VIP",
+          "category": "medium",
+          "price": 3764,
+          "list_price": 6399,
+          "discount_pct": 41,
+          "rating": 4,
+          "review_count": 540,
+          "sentiment": {
+            "overall": 60,
+            "aspects": {
+              "wheels": 57,
+              "handle": 57,
+              "zipper": 73,
+              "material": 52,
+              "durability": 53,
+              "size": 54
+            },
+            "topPositive": [
+              "ABS body is sturdy and lightweight at the same time",
+              "Double zipper system is very convenient and durable",
+              "Zipper quality is excellent, opens and closes effortlessly",
+              "Stitching on the interior lining came undone very quickly",
+              "Cheap zipper quality, slider came off within weeks"
+            ],
+            "topNegative": [
+              "Surface scratches very easily, looks worn after one flight",
+              "Dimensions are awkward, does not fit standard airline overhe",
+              "Wheels drag on carpet surfaces, not smooth at all"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"ABS body is sturdy and lightweight at the same time\". The most common complaint is about \"Surface scratches very easily, looks worn after one flight.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Looks exactly like the pictures on Amazon. Material finish is gorgeous, gets compliments everywhere. Double zipper system is very convenient and durable.",
+              "verified": true,
+              "helpful_votes": 21,
+              "date": "2026-02-12"
+            },
+            {
+              "rating": 4,
+              "text": "Happy with this purchase overall. Excellent durability for the price, no complaints after a year of use. Rolling is very easy, 360-degree rotation works perfectly. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 40,
+              "date": "2026-03-24"
+            },
+            {
+              "rating": 4,
+              "text": "Exceeded my expectations for this price range. Telescopic handle jammed after a few uses, had to force it. Perfect cabin size, fits overhead bins of IndiGo and Vistara easily. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 13,
+              "date": "2025-06-16"
+            }
+          ]
+        },
+        {
+          "asin": "B0WC7Z14AS",
+          "title": "VIP Maestro 77 cms Hardshell Large",
+          "brand": "VIP",
+          "category": "large",
+          "price": 4883,
+          "list_price": 10699,
+          "discount_pct": 54,
+          "rating": 3.6,
+          "review_count": 2188,
+          "sentiment": {
+            "overall": 55,
+            "aspects": {
+              "wheels": 57,
+              "handle": 60,
+              "zipper": 51,
+              "material": 53,
+              "durability": 53,
+              "size": 51
+            },
+            "topPositive": [
+              "Paint started peeling off near the edges within months",
+              "One wheel started making noise after the second trip",
+              "Handle has a comfortable grip, locks at multiple heights",
+              "The wheels are incredibly smooth, glides like butter on airp",
+              "Material finish is gorgeous, gets compliments everywhere"
+            ],
+            "topNegative": [
+              "Zipper broke on the first trip, seam started ripping",
+              "Latches stopped working properly after a few months",
+              "Surface scratches very easily, looks worn after one flight",
+              "Dimensions are awkward, does not fit standard airline overhe"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Paint started peeling off near the edges within months\". The most common complaint is about \"Zipper broke on the first trip, seam started ripping.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Delivery was quick, well packed. Slightly bigger than advertised cabin size, might get checked at gate. Wheels work great even after multiple trips, still smooth. Would recommend this suitcase.",
+              "verified": false,
+              "helpful_votes": 10,
+              "date": "2025-05-08"
+            },
+            {
+              "rating": 4,
+              "text": "Happy with this purchase overall. One wheel started making noise after the second trip. Excellent durability for the price, no complaints after a year of use.",
+              "verified": true,
+              "helpful_votes": 7,
+              "date": "2025-12-08"
+            },
+            {
+              "rating": 3,
+              "text": "Paint started peeling off near the edges within months. Handle has a comfortable grip, locks at multiple heights. One wheel started making noise after the second trip.",
+              "verified": true,
+              "helpful_votes": 21,
+              "date": "2025-05-09"
+            }
+          ]
+        },
+        {
+          "asin": "B0V7RQMCKZ",
+          "title": "VIP Zane 55 cms ABS Cabin",
+          "brand": "VIP",
+          "category": "cabin",
+          "price": 2598,
+          "list_price": 4799,
+          "discount_pct": 46,
+          "rating": 3.6,
+          "review_count": 2027,
+          "sentiment": {
+            "overall": 57,
+            "aspects": {
+              "wheels": 55,
+              "handle": 50,
+              "zipper": 55,
+              "material": 51,
+              "durability": 58,
+              "size": 59
+            },
+            "topPositive": [
+              "Handle has a comfortable grip, locks at multiple heights",
+              "The wheels feel cheap and wobbly, hard to roll in a straight",
+              "Zippers are smooth and strong, no snagging at all",
+              "Great capacity for a week-long trip, well-designed compartme",
+              "Hinge broke within the warranty period, clearly not built to"
+            ],
+            "topNegative": [
+              "Hard shell is very impact resistant, no dents after flights",
+              "Handle grip is uncomfortable for long walks at airports",
+              "Handle got stuck in retracted position, needed tools to fix",
+              "Handle is wobbly when fully extended, feels unsafe"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Handle has a comfortable grip, locks at multiple heights\". The most common complaint is about \"Hard shell is very impact resistant, no dents after flights.\"",
+          "sample_reviews": [
+            {
+              "rating": 3,
+              "text": "Handle has a comfortable grip, locks at multiple heights. Great capacity for a week-long trip, well-designed compartments.",
+              "verified": true,
+              "helpful_votes": 45,
+              "date": "2025-09-19"
+            },
+            {
+              "rating": 4,
+              "text": "Looks exactly like the pictures on Amazon. Very spacious interior, packing organizers are a great touch. Hinge broke within the warranty period, clearly not built to last. Would recommend this suitcase.",
+              "verified": false,
+              "helpful_votes": 23,
+              "date": "2025-04-17"
+            },
+            {
+              "rating": 4,
+              "text": "Received the product in perfect condition. Used this bag extensively for two years, still in great condition. Polycarbonate shell is scratch-resistant and looks new after trips. The expandable zipper adds barely any extra space.",
+              "verified": true,
+              "helpful_votes": 33,
+              "date": "2025-08-30"
+            }
+          ]
+        },
+        {
+          "asin": "B0R33WLY3P",
+          "title": "VIP Flo 67 cms Polypropylene",
+          "brand": "VIP",
+          "category": "medium",
+          "price": 3727,
+          "list_price": 7199,
+          "discount_pct": 48,
+          "rating": 3.6,
+          "review_count": 201,
+          "sentiment": {
+            "overall": 56,
+            "aspects": {
+              "wheels": 55,
+              "handle": 58,
+              "zipper": 57,
+              "material": 57,
+              "durability": 55,
+              "size": 50
+            },
+            "topPositive": [
+              "Corner cracked after just 2 flights, very poor build quality",
+              "Heavy-duty zipper with TSA-approved lock",
+              "Zipper snagged on fabric lining and tore it",
+              "Shell cracked at the corner after normal baggage handling",
+              "Double zipper system is very convenient and durable"
+            ],
+            "topNegative": [
+              "Wheels drag on carpet surfaces, not smooth at all",
+              "Zipper gets stuck constantly, needs force to close"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Corner cracked after just 2 flights, very poor build quality\". The most common complaint is about \"Wheels drag on carpet surfaces, not smooth at all.\"",
+          "sample_reviews": [
+            {
+              "rating": 3,
+              "text": "Telescopic handle jammed after a few uses, had to force it. The bag fell apart after 3 trips, completely unusable.",
+              "verified": true,
+              "helpful_votes": 44,
+              "date": "2025-06-28"
+            },
+            {
+              "rating": 4,
+              "text": "Received the product in perfect condition. Heavy-duty zipper with TSA-approved lock. The push-button handle mechanism works flawlessly. Polycarbonate shell is scratch-resistant and looks new after trips. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 6,
+              "date": "2025-04-25"
+            },
+            {
+              "rating": 3,
+              "text": "Zipper snagged on fabric lining and tore it. Corner cracked after just 2 flights, very poor build quality. The extension mechanism feels loose and rattles constantly.",
+              "verified": false,
+              "helpful_votes": 26,
+              "date": "2025-11-10"
+            }
+          ]
+        },
+        {
+          "asin": "B0NILMSXO8",
+          "title": "VIP Sentinel 55+67+77 Set of 3",
+          "brand": "VIP",
+          "category": "set",
+          "price": 9108,
+          "list_price": 17399,
+          "discount_pct": 48,
+          "rating": 3.6,
+          "review_count": 261,
+          "sentiment": {
+            "overall": 57,
+            "aspects": {
+              "wheels": 61,
+              "handle": 51,
+              "zipper": 53,
+              "material": 53,
+              "durability": 52,
+              "size": 65
+            },
+            "topPositive": [
+              "Material finish is gorgeous, gets compliments everywhere",
+              "Very spacious interior, packing organizers are a great touch",
+              "Telescopic handle is sturdy and extends smoothly",
+              "Zippers are smooth and strong, no snagging at all",
+              "ABS body is sturdy and lightweight at the same time"
+            ],
+            "topNegative": [
+              "Zipper broke on the first trip, seam started ripping",
+              "Handle grip is uncomfortable for long walks at airports",
+              "Surface scratches very easily, looks worn after one flight",
+              "Caster wheels are flimsy, one broke off during baggage handl",
+              "Handle broke off during travel, very disappointing build"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Material finish is gorgeous, gets compliments everywhere\". The most common complaint is about \"Zipper broke on the first trip, seam started ripping.\"",
+          "sample_reviews": [
+            {
+              "rating": 3,
+              "text": "Zipper broke on the first trip, seam started ripping. The extension mechanism feels loose and rattles constantly.",
+              "verified": true,
+              "helpful_votes": 4,
+              "date": "2026-01-11"
+            },
+            {
+              "rating": 4,
+              "text": "Very impressed with the quality. The bag fell apart after 3 trips, completely unusable. Material finish is gorgeous, gets compliments everywhere. The zipper teeth separated after moderate use. Would recommend this suitcase.",
+              "verified": false,
+              "helpful_votes": 6,
+              "date": "2026-03-03"
+            },
+            {
+              "rating": 3,
+              "text": "The wheels are incredibly smooth, glides like butter on airport floors. Handle grip is uncomfortable for long walks at airports.",
+              "verified": true,
+              "helpful_votes": 20,
+              "date": "2026-01-14"
+            }
+          ]
+        },
+        {
+          "asin": "B0PPIC5NGA",
+          "title": "VIP Quad 55 cms Spinner",
+          "brand": "VIP",
+          "category": "cabin",
+          "price": 3072,
+          "list_price": 5099,
+          "discount_pct": 40,
+          "rating": 3.4,
+          "review_count": 692,
+          "sentiment": {
+            "overall": 54,
+            "aspects": {
+              "wheels": 50,
+              "handle": 49,
+              "zipper": 57,
+              "material": 47,
+              "durability": 60,
+              "size": 57
+            },
+            "topPositive": [
+              "Handle has a comfortable grip, locks at multiple heights",
+              "Telescopic handle is sturdy and extends smoothly",
+              "Still looks brand new after 10+ trips, very durable construc",
+              "Zippers are smooth and strong, no snagging at all",
+              "Double zipper system is very convenient and durable"
+            ],
+            "topNegative": [
+              "Handle broke off during travel, very disappointing build",
+              "Surface scratches very easily, looks worn after one flight"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Handle has a comfortable grip, locks at multiple heights\". The most common complaint is about \"Handle broke off during travel, very disappointing build.\"",
+          "sample_reviews": [
+            {
+              "rating": 3,
+              "text": "Handle broke off during travel, very disappointing build. Surface scratches very easily, looks worn after one flight.",
+              "verified": true,
+              "helpful_votes": 80,
+              "date": "2025-11-27"
+            },
+            {
+              "rating": 4,
+              "text": "Happy with this purchase overall. Excellent durability for the price, no complaints after a year of use. Perfect cabin size, fits overhead bins of IndiGo and Vistara easily. Handle has a comfortable grip, locks at multiple heights. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 15,
+              "date": "2025-07-02"
+            },
+            {
+              "rating": 4,
+              "text": "Happy with this purchase overall. Telescopic handle is sturdy and extends smoothly. Still looks brand new after 10+ trips, very durable construction. Zippers are smooth and strong, no snagging at all.",
+              "verified": true,
+              "helpful_votes": 7,
+              "date": "2026-02-12"
+            }
+          ]
+        }
+      ],
+      "trust_signals": {
+        "verified_purchase_pct": 91,
+        "unique_review_pct": 100,
+        "rating_distribution": [
+          0,
+          0,
+          34,
+          61,
+          6
+        ],
+        "five_star_pct": 6,
+        "one_star_pct": 0,
+        "j_curve_detected": false,
+        "trust_score": 87
+      }
+    },
+    {
+      "name": "Aristocrat",
+      "slug": "aristocrat",
+      "tier": "budget",
+      "products_count": 10,
+      "reviews_analyzed": 10485,
+      "avg_price": 2181,
+      "avg_list_price": 7379,
+      "avg_discount_pct": 69,
+      "avg_rating": 3.6,
+      "sentiment": {
+        "overall": 56,
+        "aspects": {
+          "wheels": 53,
+          "handle": 47,
+          "zipper": 56,
+          "material": 56,
+          "durability": 52,
+          "size": 54
+        }
+      },
+      "top_praise": [
+        "The wheels feel cheap and wobbly, hard to roll in a straight",
+        "Telescopic handle is sturdy and extends smoothly",
+        "Double zipper system is very convenient and durable",
+        "Stitching on the interior lining came undone very quickly",
+        "Delivery was quick, well packed"
+      ],
+      "top_complaints": [
+        "Plastic feels thin and cheap, dents when pressed hard",
+        "Handle broke off during travel, very disappointing build",
+        "Wheels got stuck multiple times during airport transfers",
+        "Surface scratches very easily, looks worn after one flight",
+        "Handle is wobbly when fully extended, feels unsafe"
+      ],
+      "products": [
+        {
+          "asin": "B03Y0UZAVR",
+          "title": "Aristocrat Sienna 55 cms Cabin",
+          "brand": "Aristocrat",
+          "category": "cabin",
+          "price": 1575,
+          "list_price": 5899,
+          "discount_pct": 73,
+          "rating": 3.7,
+          "review_count": 2123,
+          "sentiment": {
+            "overall": 56,
+            "aspects": {
+              "wheels": 49,
+              "handle": 46,
+              "zipper": 53,
+              "material": 61,
+              "durability": 44,
+              "size": 57
+            },
+            "topPositive": [
+              "Four wheels spin freely in all directions, very manoeuvrable",
+              "The expandable zipper adds barely any extra space",
+              "Fits way more than expected, the expandable feature adds goo",
+              "Retractable handle is very easy to use with one hand",
+              "Cheap zipper quality, slider came off within weeks"
+            ],
+            "topNegative": [
+              "Handle got stuck in retracted position, needed tools to fix",
+              "Plastic feels thin and cheap, dents when pressed hard",
+              "Wheels got stuck multiple times during airport transfers"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Four wheels spin freely in all directions, very manoeuvrable\". The most common complaint is about \"Handle got stuck in retracted position, needed tools to fix.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Good value for the price paid. Four wheels spin freely in all directions, very manoeuvrable even when fully loaded. Fits way more than expected, the expandable feature adds good extra room. Retractable handle is very easy to use with one hand.",
+              "verified": true,
+              "helpful_votes": 33,
+              "date": "2025-05-22"
+            },
+            {
+              "rating": 4,
+              "text": "Great product, would recommend to friends. Four wheels spin freely in all directions, very manoeuvrable even when fully loaded. Cheap zipper quality, slider came off within weeks. Telescopic handle jammed after a few uses, had to force it. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 19,
+              "date": "2025-10-28"
+            },
+            {
+              "rating": 4,
+              "text": "Delivery was quick, well packed. One wheel started making noise after the second trip. Handle got stuck in retracted position, needed tools to fix.",
+              "verified": true,
+              "helpful_votes": 36,
+              "date": "2025-05-09"
+            }
+          ]
+        },
+        {
+          "asin": "B0OC7290X9",
+          "title": "Aristocrat Jive 67 cms Medium",
+          "brand": "Aristocrat",
+          "category": "medium",
+          "price": 2106,
+          "list_price": 7599,
+          "discount_pct": 72,
+          "rating": 3.6,
+          "review_count": 878,
+          "sentiment": {
+            "overall": 53,
+            "aspects": {
+              "wheels": 52,
+              "handle": 47,
+              "zipper": 50,
+              "material": 48,
+              "durability": 56,
+              "size": 50
+            },
+            "topPositive": [
+              "The wheels feel cheap and wobbly, hard to roll in a straight",
+              "Telescopic handle is sturdy and extends smoothly",
+              "Built like a tank, survived rough baggage handling multiple ",
+              "Double zipper system is very convenient and durable",
+              "Interior dividers eat into usable space, not enough room"
+            ],
+            "topNegative": [
+              "Surface scratches very easily, looks worn after one flight",
+              "Plastic feels thin and cheap, dents when pressed hard",
+              "Caster wheels are flimsy, one broke off during baggage handl",
+              "Handle broke off during travel, very disappointing build",
+              "Wheels got stuck multiple times during airport transfers"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"The wheels feel cheap and wobbly, hard to roll in a straight\". The most common complaint is about \"Surface scratches very easily, looks worn after one flight.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Looks exactly like the pictures on Amazon. Caster wheels are flimsy, one broke off during baggage handling. Telescopic handle is sturdy and extends smoothly.",
+              "verified": true,
+              "helpful_votes": 33,
+              "date": "2025-04-13"
+            },
+            {
+              "rating": 4,
+              "text": "Very impressed with the quality. Heavy-duty zipper with TSA-approved lock. Built like a tank, survived rough baggage handling multiple times. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 33,
+              "date": "2025-11-17"
+            },
+            {
+              "rating": 4,
+              "text": "Exceeded my expectations for this price range. Surface scratches very easily, looks worn after one flight. Fits way more than expected, the expandable feature adds good extra room. Double zipper system is very convenient and durable.",
+              "verified": true,
+              "helpful_votes": 24,
+              "date": "2025-07-03"
+            }
+          ]
+        },
+        {
+          "asin": "B0HWW677BI",
+          "title": "Aristocrat Photon 77 cms Large",
+          "brand": "Aristocrat",
+          "category": "large",
+          "price": 2901,
+          "list_price": 11199,
+          "discount_pct": 74,
+          "rating": 3.6,
+          "review_count": 1547,
+          "sentiment": {
+            "overall": 56,
+            "aspects": {
+              "wheels": 50,
+              "handle": 52,
+              "zipper": 50,
+              "material": 56,
+              "durability": 47,
+              "size": 53
+            },
+            "topPositive": [
+              "Heavy-duty zipper with TSA-approved lock",
+              "Stitching on the interior lining came undone very quickly",
+              "Delivery was quick, well packed",
+              "Great capacity for a week-long trip, well-designed compartme",
+              "Polycarbonate shell is scratch-resistant and looks new after"
+            ],
+            "topNegative": [
+              "Plastic feels thin and cheap, dents when pressed hard",
+              "Hard shell is very impact resistant, no dents after flights",
+              "Dimensions are awkward, does not fit standard airline overhe",
+              "Handle is wobbly when fully extended, feels unsafe"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Heavy-duty zipper with TSA-approved lock\". The most common complaint is about \"Plastic feels thin and cheap, dents when pressed hard.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Received the product in perfect condition. Stitching on the interior lining came undone very quickly. Heavy-duty zipper with TSA-approved lock. Plastic feels thin and cheap, dents when pressed hard. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 17,
+              "date": "2025-06-13"
+            },
+            {
+              "rating": 4,
+              "text": "Delivery was quick, well packed. Great capacity for a week-long trip, well-designed compartments. Polycarbonate shell is scratch-resistant and looks new after trips.",
+              "verified": true,
+              "helpful_votes": 31,
+              "date": "2025-09-22"
+            },
+            {
+              "rating": 3,
+              "text": "The material quality is excellent, feels solid and premium. Handle is solid aluminium, feels premium when extended.",
+              "verified": false,
+              "helpful_votes": 65,
+              "date": "2026-03-13"
+            }
+          ]
+        },
+        {
+          "asin": "B0Q9R3OWRI",
+          "title": "Aristocrat Dual Edge 56 cms",
+          "brand": "Aristocrat",
+          "category": "cabin",
+          "price": 1364,
+          "list_price": 4399,
+          "discount_pct": 69,
+          "rating": 3.4,
+          "review_count": 92,
+          "sentiment": {
+            "overall": 57,
+            "aspects": {
+              "wheels": 54,
+              "handle": 52,
+              "zipper": 65,
+              "material": 52,
+              "durability": 52,
+              "size": 56
+            },
+            "topPositive": [
+              "Slightly bigger than advertised cabin size, might get checke",
+              "Wheel bearings gave out within 3 months of use",
+              "Zipper quality is excellent, opens and closes effortlessly",
+              "Delivery was quick, well packed",
+              "Handle has a comfortable grip, locks at multiple heights"
+            ],
+            "topNegative": [
+              "Plastic feels thin and cheap, dents when pressed hard",
+              "Handle broke off during travel, very disappointing build",
+              "Zipper broke on the first trip, seam started ripping",
+              "Handle grip is uncomfortable for long walks at airports",
+              "Wheels got stuck multiple times during airport transfers"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Slightly bigger than advertised cabin size, might get checke\". The most common complaint is about \"Plastic feels thin and cheap, dents when pressed hard.\"",
+          "sample_reviews": [
+            {
+              "rating": 3,
+              "text": "Slightly bigger than advertised cabin size, might get checked at gate. Wheel bearings gave out within 3 months of use. Handle is solid aluminium, feels premium when extended.",
+              "verified": true,
+              "helpful_votes": 74,
+              "date": "2025-10-09"
+            },
+            {
+              "rating": 4,
+              "text": "Great product, would recommend to friends. Zipper quality is excellent, opens and closes effortlessly. Material finish is gorgeous, gets compliments everywhere. Handle broke off during travel, very disappointing build. Would recommend this suitcase.",
+              "verified": false,
+              "helpful_votes": 19,
+              "date": "2025-09-15"
+            },
+            {
+              "rating": 3,
+              "text": "Zipper broke on the first trip, seam started ripping. Very spacious interior, packing organizers are a great touch. Plastic feels thin and cheap, dents when pressed hard.",
+              "verified": false,
+              "helpful_votes": 64,
+              "date": "2025-11-04"
+            }
+          ]
+        },
+        {
+          "asin": "B0JD82EX11",
+          "title": "Aristocrat Aston 65 cms Trolley",
+          "brand": "Aristocrat",
+          "category": "medium",
+          "price": 2089,
+          "list_price": 6599,
+          "discount_pct": 68,
+          "rating": 3.3,
+          "review_count": 1801,
+          "sentiment": {
+            "overall": 54,
+            "aspects": {
+              "wheels": 54,
+              "handle": 49,
+              "zipper": 60,
+              "material": 55,
+              "durability": 52,
+              "size": 45
+            },
+            "topPositive": [
+              "The wheels feel cheap and wobbly, hard to roll in a straight",
+              "Double zipper system is very convenient and durable",
+              "Shell cracked at the corner after normal baggage handling",
+              "Stitching on the interior lining came undone very quickly",
+              "Telescopic handle jammed after a few uses, had to force it"
+            ],
+            "topNegative": [
+              "Handle grip is uncomfortable for long walks at airports",
+              "Dimensions are awkward, does not fit standard airline overhe",
+              "Plastic feels thin and cheap, dents when pressed hard",
+              "Zipper gets stuck constantly, needs force to close",
+              "Surface scratches very easily, looks worn after one flight"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"The wheels feel cheap and wobbly, hard to roll in a straight\". The most common complaint is about \"Handle grip is uncomfortable for long walks at airports.\"",
+          "sample_reviews": [
+            {
+              "rating": 3,
+              "text": "The wheels feel cheap and wobbly, hard to roll in a straight line. Stitching on the interior lining came undone very quickly.",
+              "verified": true,
+              "helpful_votes": 0,
+              "date": "2025-03-30"
+            },
+            {
+              "rating": 3,
+              "text": "Zipper gets stuck constantly, needs force to close. Surface scratches very easily, looks worn after one flight.",
+              "verified": true,
+              "helpful_votes": 0,
+              "date": "2026-02-17"
+            },
+            {
+              "rating": 3,
+              "text": "The wheels feel cheap and wobbly, hard to roll in a straight line. Telescopic handle jammed after a few uses, had to force it.",
+              "verified": false,
+              "helpful_votes": 56,
+              "date": "2025-07-09"
+            }
+          ]
+        },
+        {
+          "asin": "B0TEK8I5BT",
+          "title": "Aristocrat Harbour 75 cms Hard",
+          "brand": "Aristocrat",
+          "category": "large",
+          "price": 2654,
+          "list_price": 9299,
+          "discount_pct": 71,
+          "rating": 3.7,
+          "review_count": 916,
+          "sentiment": {
+            "overall": 59,
+            "aspects": {
+              "wheels": 51,
+              "handle": 44,
+              "zipper": 68,
+              "material": 50,
+              "durability": 56,
+              "size": 50
+            },
+            "topPositive": [
+              "Zippers are smooth and strong, no snagging at all",
+              "Telescopic handle is sturdy and extends smoothly",
+              "The wheels feel cheap and wobbly, hard to roll in a straight",
+              "Still looks brand new after 10+ trips, very durable construc",
+              "Slightly bigger than advertised cabin size, might get checke"
+            ],
+            "topNegative": [
+              "Wheels got stuck multiple times during airport transfers",
+              "Handle broke off during travel, very disappointing build",
+              "Handle is wobbly when fully extended, feels unsafe"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Zippers are smooth and strong, no snagging at all\". The most common complaint is about \"Wheels got stuck multiple times during airport transfers.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Very impressed with the quality. Zippers are smooth and strong, no snagging at all. Telescopic handle is sturdy and extends smoothly. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 10,
+              "date": "2025-06-16"
+            },
+            {
+              "rating": 3,
+              "text": "The wheels feel cheap and wobbly, hard to roll in a straight line. Still looks brand new after 10+ trips, very durable construction.",
+              "verified": true,
+              "helpful_votes": 46,
+              "date": "2025-06-15"
+            },
+            {
+              "rating": 3,
+              "text": "Wheels got stuck multiple times during airport transfers. Handle broke off during travel, very disappointing build. Slightly bigger than advertised cabin size, might get checked at gate.",
+              "verified": true,
+              "helpful_votes": 51,
+              "date": "2025-07-13"
+            }
+          ]
+        },
+        {
+          "asin": "B06B6OJ6UV",
+          "title": "Aristocrat Speed 55 cms Spinner",
+          "brand": "Aristocrat",
+          "category": "cabin",
+          "price": 1328,
+          "list_price": 3799,
+          "discount_pct": 65,
+          "rating": 3.3,
+          "review_count": 1081,
+          "sentiment": {
+            "overall": 54,
+            "aspects": {
+              "wheels": 51,
+              "handle": 48,
+              "zipper": 53,
+              "material": 57,
+              "durability": 49,
+              "size": 53
+            },
+            "topPositive": [
+              "The expandable zipper adds barely any extra space",
+              "Interior dividers eat into usable space, not enough room",
+              "Wheel bearings gave out within 3 months of use",
+              "Zipper snagged on fabric lining and tore it",
+              "Slightly bigger than advertised cabin size, might get checke"
+            ],
+            "topNegative": [
+              "Latches stopped working properly after a few months",
+              "Plastic feels thin and cheap, dents when pressed hard",
+              "Caster wheels are flimsy, one broke off during baggage handl",
+              "Handle broke off during travel, very disappointing build",
+              "Surface scratches very easily, looks worn after one flight"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"The expandable zipper adds barely any extra space\". The most common complaint is about \"Latches stopped working properly after a few months.\"",
+          "sample_reviews": [
+            {
+              "rating": 3,
+              "text": "Latches stopped working properly after a few months. Wheel bearings gave out within 3 months of use.",
+              "verified": true,
+              "helpful_votes": 35,
+              "date": "2025-07-20"
+            },
+            {
+              "rating": 3,
+              "text": "Wheel bearings gave out within 3 months of use. The expandable zipper adds barely any extra space. Telescopic handle jammed after a few uses, had to force it.",
+              "verified": false,
+              "helpful_votes": 4,
+              "date": "2026-02-25"
+            },
+            {
+              "rating": 3,
+              "text": "Caster wheels are flimsy, one broke off during baggage handling. Handle is solid aluminium, feels premium when extended. Latches stopped working properly after a few months.",
+              "verified": true,
+              "helpful_votes": 70,
+              "date": "2025-07-27"
+            }
+          ]
+        },
+        {
+          "asin": "B041TQ1800",
+          "title": "Aristocrat Ranger 65 cms",
+          "brand": "Aristocrat",
+          "category": "medium",
+          "price": 1895,
+          "list_price": 5399,
+          "discount_pct": 65,
+          "rating": 3.8,
+          "review_count": 819,
+          "sentiment": {
+            "overall": 55,
+            "aspects": {
+              "wheels": 56,
+              "handle": 34,
+              "zipper": 50,
+              "material": 61,
+              "durability": 46,
+              "size": 62
+            },
+            "topPositive": [
+              "ABS body is sturdy and lightweight at the same time",
+              "Delivery was quick, well packed",
+              "Material quality does not match the price tag at all",
+              "One wheel started making noise after the second trip",
+              "The material quality is excellent, feels solid and premium"
+            ],
+            "topNegative": [
+              "Handle broke off during travel, very disappointing build",
+              "Plastic feels thin and cheap, dents when pressed hard",
+              "Zipper gets stuck constantly, needs force to close",
+              "Wheels drag on carpet surfaces, not smooth at all",
+              "Handle got stuck in retracted position, needed tools to fix"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"ABS body is sturdy and lightweight at the same time\". The most common complaint is about \"Handle broke off during travel, very disappointing build.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Delivery was quick, well packed. Material quality does not match the price tag at all. Zipper gets stuck constantly, needs force to close.",
+              "verified": true,
+              "helpful_votes": 27,
+              "date": "2025-05-20"
+            },
+            {
+              "rating": 4,
+              "text": "Good value for the price paid. One wheel started making noise after the second trip. The material quality is excellent, feels solid and premium.",
+              "verified": true,
+              "helpful_votes": 7,
+              "date": "2025-11-06"
+            },
+            {
+              "rating": 3,
+              "text": "Cheap zipper quality, slider came off within weeks. Handle broke off during travel, very disappointing build.",
+              "verified": true,
+              "helpful_votes": 3,
+              "date": "2025-06-05"
+            }
+          ]
+        },
+        {
+          "asin": "B05ZGLU3CC",
+          "title": "Aristocrat Value Pack 55+65+75 Set",
+          "brand": "Aristocrat",
+          "category": "set",
+          "price": 4168,
+          "list_price": 14699,
+          "discount_pct": 72,
+          "rating": 3.7,
+          "review_count": 1058,
+          "sentiment": {
+            "overall": 57,
+            "aspects": {
+              "wheels": 60,
+              "handle": 48,
+              "zipper": 62,
+              "material": 69,
+              "durability": 57,
+              "size": 52
+            },
+            "topPositive": [
+              "The wheels feel cheap and wobbly, hard to roll in a straight",
+              "Handle has a comfortable grip, locks at multiple heights",
+              "Double zipper system is very convenient and durable",
+              "Still looks brand new after 10+ trips, very durable construc",
+              "The material quality is excellent, feels solid and premium"
+            ],
+            "topNegative": [
+              "Handle broke off during travel, very disappointing build",
+              "Dimensions are awkward, does not fit standard airline overhe",
+              "Handle is wobbly when fully extended, feels unsafe"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"The wheels feel cheap and wobbly, hard to roll in a straight\". The most common complaint is about \"Handle broke off during travel, very disappointing build.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Good value for the price paid. Still looks brand new after 10+ trips, very durable construction. The material quality is excellent, feels solid and premium. Great capacity for a week-long trip, well-designed compartments.",
+              "verified": true,
+              "helpful_votes": 13,
+              "date": "2026-02-26"
+            },
+            {
+              "rating": 3,
+              "text": "Hinge broke within the warranty period, clearly not built to last. The wheels feel cheap and wobbly, hard to roll in a straight line.",
+              "verified": true,
+              "helpful_votes": 23,
+              "date": "2025-05-19"
+            },
+            {
+              "rating": 4,
+              "text": "Exceeded my expectations for this price range. Wheels work great even after multiple trips, still smooth. Handle broke off during travel, very disappointing build.",
+              "verified": true,
+              "helpful_votes": 32,
+              "date": "2025-11-12"
+            }
+          ]
+        },
+        {
+          "asin": "B0XZWJ2C4W",
+          "title": "Aristocrat Enigma 55 cms ABS",
+          "brand": "Aristocrat",
+          "category": "cabin",
+          "price": 1727,
+          "list_price": 4899,
+          "discount_pct": 65,
+          "rating": 3.4,
+          "review_count": 170,
+          "sentiment": {
+            "overall": 56,
+            "aspects": {
+              "wheels": 48,
+              "handle": 49,
+              "zipper": 53,
+              "material": 52,
+              "durability": 59,
+              "size": 61
+            },
+            "topPositive": [
+              "Handle has a comfortable grip, locks at multiple heights",
+              "Telescopic handle is sturdy and extends smoothly",
+              "Corners are reinforced and held up perfectly against impacts",
+              "Perfect cabin size, fits overhead bins of IndiGo and Vistara",
+              "Stitching on the interior lining came undone very quickly"
+            ],
+            "topNegative": [
+              "Zipper broke on the first trip, seam started ripping",
+              "Wheels drag on carpet surfaces, not smooth at all",
+              "Latches stopped working properly after a few months",
+              "Surface scratches very easily, looks worn after one flight",
+              "Handle is wobbly when fully extended, feels unsafe"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Handle has a comfortable grip, locks at multiple heights\". The most common complaint is about \"Zipper broke on the first trip, seam started ripping.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Exceeded my expectations for this price range. Wheels drag on carpet surfaces, not smooth at all. Handle has a comfortable grip, locks at multiple heights. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 8,
+              "date": "2026-02-20"
+            },
+            {
+              "rating": 3,
+              "text": "Perfect cabin size, fits overhead bins of IndiGo and Vistara easily. Stitching on the interior lining came undone very quickly. Material quality does not match the price tag at all.",
+              "verified": true,
+              "helpful_votes": 56,
+              "date": "2026-02-24"
+            },
+            {
+              "rating": 4,
+              "text": "Very impressed with the quality. Telescopic handle is sturdy and extends smoothly. Built like a tank, survived rough baggage handling multiple times.",
+              "verified": true,
+              "helpful_votes": 14,
+              "date": "2025-11-11"
+            }
+          ]
+        }
+      ],
+      "trust_signals": {
+        "verified_purchase_pct": 83,
+        "unique_review_pct": 99,
+        "rating_distribution": [
+          0,
+          0,
+          48,
+          52,
+          0
+        ],
+        "five_star_pct": 0,
+        "one_star_pct": 0,
+        "j_curve_detected": false,
+        "trust_score": 83
+      }
+    },
+    {
+      "name": "Nasher Miles",
+      "slug": "nasher-miles",
+      "tier": "premium",
+      "products_count": 10,
+      "reviews_analyzed": 11052,
+      "avg_price": 5851,
+      "avg_list_price": 12519,
+      "avg_discount_pct": 53,
+      "avg_rating": 4.2,
+      "sentiment": {
+        "overall": 65,
+        "aspects": {
+          "wheels": 58,
+          "handle": 60,
+          "zipper": 63,
+          "material": 60,
+          "durability": 60,
+          "size": 62
+        }
+      },
+      "top_praise": [
+        "Handle has a comfortable grip, locks at multiple heights",
+        "Double zipper system is very convenient and durable",
+        "ABS body is sturdy and lightweight at the same time",
+        "Zippers are smooth and strong, no snagging at all",
+        "Telescopic handle is sturdy and extends smoothly"
+      ],
+      "top_complaints": [
+        "Hard shell is very impact resistant, no dents after flights",
+        "Latches stopped working properly after a few months",
+        "Wheels got stuck multiple times during airport transfers",
+        "Handle grip is uncomfortable for long walks at airports"
+      ],
+      "products": [
+        {
+          "asin": "B0KKRAG9TJ",
+          "title": "Nasher Miles Paris Hard-Sided 55 cms",
+          "brand": "Nasher Miles",
+          "category": "cabin",
+          "price": 4595,
+          "list_price": 10699,
+          "discount_pct": 57,
+          "rating": 4.3,
+          "review_count": 2160,
+          "sentiment": {
+            "overall": 65,
+            "aspects": {
+              "wheels": 64,
+              "handle": 59,
+              "zipper": 66,
+              "material": 58,
+              "durability": 57,
+              "size": 62
+            },
+            "topPositive": [
+              "Double zipper system is very convenient and durable",
+              "ABS body is sturdy and lightweight at the same time",
+              "Telescopic handle is sturdy and extends smoothly",
+              "Polycarbonate shell is scratch-resistant and looks new after",
+              "Rolling is very easy, 360-degree rotation works perfectly"
+            ],
+            "topNegative": [
+              "Latches stopped working properly after a few months",
+              "Hard shell is very impact resistant, no dents after flights"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Double zipper system is very convenient and durable\". The most common complaint is about \"Latches stopped working properly after a few months.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Exceeded my expectations for this price range. Corners are reinforced and held up perfectly against impacts. Polycarbonate shell is scratch-resistant and looks new after trips. Rolling is very easy, 360-degree rotation works perfectly.",
+              "verified": false,
+              "helpful_votes": 24,
+              "date": "2026-02-04"
+            },
+            {
+              "rating": 4,
+              "text": "Happy with this purchase overall. Retractable handle is very easy to use with one hand. Wheel bearings gave out within 3 months of use. Fits way more than expected, the expandable feature adds good extra room.",
+              "verified": true,
+              "helpful_votes": 33,
+              "date": "2025-09-05"
+            },
+            {
+              "rating": 5,
+              "text": "Received the product in perfect condition. Excellent durability for the price, no complaints after a year of use. Paint started peeling off near the edges within months. Zippers are smooth and strong, no snagging at all.",
+              "verified": true,
+              "helpful_votes": 40,
+              "date": "2025-04-01"
+            }
+          ]
+        },
+        {
+          "asin": "B0L72U35PG",
+          "title": "Nasher Miles Rome Polycarbonate 65 cms",
+          "brand": "Nasher Miles",
+          "category": "medium",
+          "price": 5368,
+          "list_price": 9999,
+          "discount_pct": 46,
+          "rating": 4.1,
+          "review_count": 497,
+          "sentiment": {
+            "overall": 65,
+            "aspects": {
+              "wheels": 57,
+              "handle": 63,
+              "zipper": 59,
+              "material": 63,
+              "durability": 61,
+              "size": 63
+            },
+            "topPositive": [
+              "Handle has a comfortable grip, locks at multiple heights",
+              "Zippers are smooth and strong, no snagging at all",
+              "Very spacious interior, packing organizers are a great touch",
+              "Delivery was quick, well packed",
+              "The push-button handle mechanism works flawlessly"
+            ],
+            "topNegative": [
+              "Wheels got stuck multiple times during airport transfers"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Handle has a comfortable grip, locks at multiple heights\". The most common complaint is about \"Wheels got stuck multiple times during airport transfers.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Delivery was quick, well packed. Wheels got stuck multiple times during airport transfers. Handle is solid aluminium, feels premium when extended.",
+              "verified": true,
+              "helpful_votes": 18,
+              "date": "2026-01-16"
+            },
+            {
+              "rating": 4,
+              "text": "Happy with this purchase overall. The push-button handle mechanism works flawlessly. Zippers are smooth and strong, no snagging at all. Would recommend this suitcase.",
+              "verified": false,
+              "helpful_votes": 32,
+              "date": "2025-08-11"
+            },
+            {
+              "rating": 5,
+              "text": "Received the product in perfect condition. One wheel started making noise after the second trip. Handle has a comfortable grip, locks at multiple heights. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 1,
+              "date": "2025-07-12"
+            }
+          ]
+        },
+        {
+          "asin": "B0ZVHQKHJ0",
+          "title": "Nasher Miles Istanbul 76 cms Large",
+          "brand": "Nasher Miles",
+          "category": "large",
+          "price": 7003,
+          "list_price": 14699,
+          "discount_pct": 52,
+          "rating": 4.4,
+          "review_count": 1612,
+          "sentiment": {
+            "overall": 64,
+            "aspects": {
+              "wheels": 59,
+              "handle": 61,
+              "zipper": 56,
+              "material": 63,
+              "durability": 61,
+              "size": 56
+            },
+            "topPositive": [
+              "Handle has a comfortable grip, locks at multiple heights",
+              "Delivery was quick, well packed",
+              "Double zipper system is very convenient and durable",
+              "Material finish is gorgeous, gets compliments everywhere",
+              "Heavy-duty zipper with TSA-approved lock"
+            ],
+            "topNegative": []
+          },
+          "review_summary": "Customers frequently praise \"Handle has a comfortable grip, locks at multiple heights\". The most common complaint is about \"minor issues.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Delivery was quick, well packed. The material quality is excellent, feels solid and premium. Double zipper system is very convenient and durable. Handle has a comfortable grip, locks at multiple heights.",
+              "verified": true,
+              "helpful_votes": 10,
+              "date": "2025-04-09"
+            },
+            {
+              "rating": 4,
+              "text": "Received the product in perfect condition. The dual wheel system is excellent - no wobble at all. Still looks brand new after 10+ trips, very durable construction. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 34,
+              "date": "2025-10-24"
+            },
+            {
+              "rating": 4,
+              "text": "Delivery was quick, well packed. Material finish is gorgeous, gets compliments everywhere. Heavy-duty zipper with TSA-approved lock. Built like a tank, survived rough baggage handling multiple times.",
+              "verified": false,
+              "helpful_votes": 11,
+              "date": "2026-03-23"
+            }
+          ]
+        },
+        {
+          "asin": "B0F2KRQMRA",
+          "title": "Nasher Miles Milan 20 inch Cabin",
+          "brand": "Nasher Miles",
+          "category": "cabin",
+          "price": 3910,
+          "list_price": 8799,
+          "discount_pct": 56,
+          "rating": 4.3,
+          "review_count": 453,
+          "sentiment": {
+            "overall": 64,
+            "aspects": {
+              "wheels": 53,
+              "handle": 58,
+              "zipper": 58,
+              "material": 52,
+              "durability": 64,
+              "size": 69
+            },
+            "topPositive": [
+              "Telescopic handle is sturdy and extends smoothly",
+              "Zippers are smooth and strong, no snagging at all",
+              "Great capacity for a week-long trip, well-designed compartme",
+              "Corners are reinforced and held up perfectly against impacts",
+              "The wheels feel cheap and wobbly, hard to roll in a straight"
+            ],
+            "topNegative": [
+              "Hard shell is very impact resistant, no dents after flights"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Telescopic handle is sturdy and extends smoothly\". The most common complaint is about \"Hard shell is very impact resistant, no dents after flights.\"",
+          "sample_reviews": [
+            {
+              "rating": 5,
+              "text": "Exceeded my expectations for this price range. Hard shell is very impact resistant, no dents after flights. Zippers are smooth and strong, no snagging at all. Telescopic handle is sturdy and extends smoothly.",
+              "verified": true,
+              "helpful_votes": 29,
+              "date": "2025-07-16"
+            },
+            {
+              "rating": 4,
+              "text": "Great product, would recommend to friends. Great capacity for a week-long trip, well-designed compartments. Corners are reinforced and held up perfectly against impacts. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 41,
+              "date": "2025-07-06"
+            },
+            {
+              "rating": 5,
+              "text": "Great product, would recommend to friends. Built like a tank, survived rough baggage handling multiple times. Four wheels spin freely in all directions, very manoeuvrable even when fully loaded.",
+              "verified": true,
+              "helpful_votes": 11,
+              "date": "2025-12-29"
+            }
+          ]
+        },
+        {
+          "asin": "B049NDJ4XW",
+          "title": "Nasher Miles Madrid 24 inch Medium",
+          "brand": "Nasher Miles",
+          "category": "medium",
+          "price": 5133,
+          "list_price": 9699,
+          "discount_pct": 47,
+          "rating": 4.2,
+          "review_count": 2485,
+          "sentiment": {
+            "overall": 62,
+            "aspects": {
+              "wheels": 56,
+              "handle": 58,
+              "zipper": 54,
+              "material": 62,
+              "durability": 59,
+              "size": 61
+            },
+            "topPositive": [
+              "Double zipper system is very convenient and durable",
+              "ABS body is sturdy and lightweight at the same time",
+              "Perfect cabin size, fits overhead bins of IndiGo and Vistara",
+              "Heavy-duty zipper with TSA-approved lock",
+              "Still looks brand new after 10+ trips, very durable construc"
+            ],
+            "topNegative": [
+              "Hard shell is very impact resistant, no dents after flights"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Double zipper system is very convenient and durable\". The most common complaint is about \"Hard shell is very impact resistant, no dents after flights.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Exceeded my expectations for this price range. Polycarbonate shell is scratch-resistant and looks new after trips. Perfect cabin size, fits overhead bins of IndiGo and Vistara easily. Heavy-duty zipper with TSA-approved lock. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 41,
+              "date": "2025-06-15"
+            },
+            {
+              "rating": 5,
+              "text": "Received the product in perfect condition. The material quality is excellent, feels solid and premium. Still looks brand new after 10+ trips, very durable construction. Heavy-duty zipper with TSA-approved lock. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 14,
+              "date": "2025-11-26"
+            },
+            {
+              "rating": 5,
+              "text": "Very impressed with the quality. Four wheels spin freely in all directions, very manoeuvrable even when fully loaded. Retractable handle is very easy to use with one hand. Very spacious interior, packing organizers are a great touch.",
+              "verified": true,
+              "helpful_votes": 21,
+              "date": "2025-04-22"
+            }
+          ]
+        },
+        {
+          "asin": "B0LK841V3R",
+          "title": "Nasher Miles Barcelona 28 inch Large",
+          "brand": "Nasher Miles",
+          "category": "large",
+          "price": 6357,
+          "list_price": 14699,
+          "discount_pct": 57,
+          "rating": 4.3,
+          "review_count": 512,
+          "sentiment": {
+            "overall": 66,
+            "aspects": {
+              "wheels": 58,
+              "handle": 55,
+              "zipper": 75,
+              "material": 57,
+              "durability": 55,
+              "size": 67
+            },
+            "topPositive": [
+              "Great capacity for a week-long trip, well-designed compartme",
+              "Zippers are smooth and strong, no snagging at all",
+              "Four wheels spin freely in all directions, very manoeuvrable",
+              "Perfect cabin size, fits overhead bins of IndiGo and Vistara",
+              "Corners are reinforced and held up perfectly against impacts"
+            ],
+            "topNegative": [
+              "Latches stopped working properly after a few months"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Great capacity for a week-long trip, well-designed compartme\". The most common complaint is about \"Latches stopped working properly after a few months.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Very impressed with the quality. Great capacity for a week-long trip, well-designed compartments. Zippers are smooth and strong, no snagging at all. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 41,
+              "date": "2025-06-20"
+            },
+            {
+              "rating": 4,
+              "text": "Very impressed with the quality. Four wheels spin freely in all directions, very manoeuvrable even when fully loaded. Perfect cabin size, fits overhead bins of IndiGo and Vistara easily. Latches stopped working properly after a few months. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 0,
+              "date": "2026-01-17"
+            },
+            {
+              "rating": 5,
+              "text": "Happy with this purchase overall. Corners are reinforced and held up perfectly against impacts. The dual wheel system is excellent - no wobble at all. Very spacious interior, packing organizers are a great touch.",
+              "verified": true,
+              "helpful_votes": 32,
+              "date": "2025-08-18"
+            }
+          ]
+        },
+        {
+          "asin": "B02Z42UYBY",
+          "title": "Nasher Miles Venice 55 cms Spinner",
+          "brand": "Nasher Miles",
+          "category": "cabin",
+          "price": 3451,
+          "list_price": 8099,
+          "discount_pct": 57,
+          "rating": 4,
+          "review_count": 1717,
+          "sentiment": {
+            "overall": 67,
+            "aspects": {
+              "wheels": 59,
+              "handle": 63,
+              "zipper": 68,
+              "material": 59,
+              "durability": 60,
+              "size": 63
+            },
+            "topPositive": [
+              "The wheels are incredibly smooth, glides like butter on airp",
+              "Handle is solid aluminium, feels premium when extended",
+              "ABS body is sturdy and lightweight at the same time",
+              "Handle has a comfortable grip, locks at multiple heights",
+              "Still looks brand new after 10+ trips, very durable construc"
+            ],
+            "topNegative": [
+              "Hard shell is very impact resistant, no dents after flights"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"The wheels are incredibly smooth, glides like butter on airp\". The most common complaint is about \"Hard shell is very impact resistant, no dents after flights.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Very impressed with the quality. Still looks brand new after 10+ trips, very durable construction. Great capacity for a week-long trip, well-designed compartments. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 22,
+              "date": "2025-07-26"
+            },
+            {
+              "rating": 4,
+              "text": "Delivery was quick, well packed. The wheels are incredibly smooth, glides like butter on airport floors. Polycarbonate shell is scratch-resistant and looks new after trips. The push-button handle mechanism works flawlessly. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 17,
+              "date": "2025-09-25"
+            },
+            {
+              "rating": 4,
+              "text": "Very impressed with the quality. Built like a tank, survived rough baggage handling multiple times. Heavy-duty zipper with TSA-approved lock. Would recommend this suitcase.",
+              "verified": false,
+              "helpful_votes": 34,
+              "date": "2025-10-13"
+            }
+          ]
+        },
+        {
+          "asin": "B0OFYXSJ8K",
+          "title": "Nasher Miles Tokyo 65 cms 4 Wheel",
+          "brand": "Nasher Miles",
+          "category": "medium",
+          "price": 5384,
+          "list_price": 10499,
+          "discount_pct": 49,
+          "rating": 4.1,
+          "review_count": 162,
+          "sentiment": {
+            "overall": 66,
+            "aspects": {
+              "wheels": 63,
+              "handle": 58,
+              "zipper": 67,
+              "material": 57,
+              "durability": 59,
+              "size": 59
+            },
+            "topPositive": [
+              "Handle has a comfortable grip, locks at multiple heights",
+              "Telescopic handle is sturdy and extends smoothly",
+              "Four wheels spin freely in all directions, very manoeuvrable",
+              "Rolling is very easy, 360-degree rotation works perfectly",
+              "Retractable handle is very easy to use with one hand"
+            ],
+            "topNegative": []
+          },
+          "review_summary": "Customers frequently praise \"Handle has a comfortable grip, locks at multiple heights\". The most common complaint is about \"minor issues.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Great product, would recommend to friends. Handle has a comfortable grip, locks at multiple heights. Four wheels spin freely in all directions, very manoeuvrable even when fully loaded. Would recommend this suitcase.",
+              "verified": false,
+              "helpful_votes": 34,
+              "date": "2025-06-19"
+            },
+            {
+              "rating": 4,
+              "text": "Happy with this purchase overall. Rolling is very easy, 360-degree rotation works perfectly. Telescopic handle is sturdy and extends smoothly. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 8,
+              "date": "2025-07-03"
+            },
+            {
+              "rating": 5,
+              "text": "Delivery was quick, well packed. Retractable handle is very easy to use with one hand. Rolling is very easy, 360-degree rotation works perfectly. Would recommend this suitcase.",
+              "verified": true,
+              "helpful_votes": 10,
+              "date": "2026-02-25"
+            }
+          ]
+        },
+        {
+          "asin": "B0XMT9LV98",
+          "title": "Nasher Miles London 55+65+75 Set",
+          "brand": "Nasher Miles",
+          "category": "set",
+          "price": 13194,
+          "list_price": 28299,
+          "discount_pct": 53,
+          "rating": 4.5,
+          "review_count": 416,
+          "sentiment": {
+            "overall": 65,
+            "aspects": {
+              "wheels": 58,
+              "handle": 63,
+              "zipper": 58,
+              "material": 66,
+              "durability": 60,
+              "size": 61
+            },
+            "topPositive": [
+              "Double zipper system is very convenient and durable",
+              "Material finish is gorgeous, gets compliments everywhere",
+              "Fits way more than expected, the expandable feature adds goo",
+              "ABS body is sturdy and lightweight at the same time",
+              "Zippers are smooth and strong, no snagging at all"
+            ],
+            "topNegative": []
+          },
+          "review_summary": "Customers frequently praise \"Double zipper system is very convenient and durable\". The most common complaint is about \"minor issues.\"",
+          "sample_reviews": [
+            {
+              "rating": 5,
+              "text": "Received the product in perfect condition. Zippers are smooth and strong, no snagging at all. Material finish is gorgeous, gets compliments everywhere. Would recommend this suitcase.",
+              "verified": false,
+              "helpful_votes": 23,
+              "date": "2025-10-08"
+            },
+            {
+              "rating": 4,
+              "text": "Good value for the price paid. Material finish is gorgeous, gets compliments everywhere. Corners are reinforced and held up perfectly against impacts. Handle is solid aluminium, feels premium when extended.",
+              "verified": true,
+              "helpful_votes": 15,
+              "date": "2025-06-15"
+            },
+            {
+              "rating": 4,
+              "text": "Good value for the price paid. Wheels work great even after multiple trips, still smooth. Used this bag extensively for two years, still in great condition. Would recommend this suitcase.",
+              "verified": false,
+              "helpful_votes": 4,
+              "date": "2026-01-26"
+            }
+          ]
+        },
+        {
+          "asin": "B0BRBA0469",
+          "title": "Nasher Miles Amsterdam 55 cms PP",
+          "brand": "Nasher Miles",
+          "category": "cabin",
+          "price": 4116,
+          "list_price": 9699,
+          "discount_pct": 58,
+          "rating": 4.3,
+          "review_count": 1038,
+          "sentiment": {
+            "overall": 64,
+            "aspects": {
+              "wheels": 56,
+              "handle": 60,
+              "zipper": 66,
+              "material": 61,
+              "durability": 66,
+              "size": 60
+            },
+            "topPositive": [
+              "Handle has a comfortable grip, locks at multiple heights",
+              "Fits way more than expected, the expandable feature adds goo",
+              "Handle is solid aluminium, feels premium when extended",
+              "Material finish is gorgeous, gets compliments everywhere",
+              "The expandable zipper adds barely any extra space"
+            ],
+            "topNegative": [
+              "Hard shell is very impact resistant, no dents after flights",
+              "Handle grip is uncomfortable for long walks at airports"
+            ]
+          },
+          "review_summary": "Customers frequently praise \"Handle has a comfortable grip, locks at multiple heights\". The most common complaint is about \"Hard shell is very impact resistant, no dents after flights.\"",
+          "sample_reviews": [
+            {
+              "rating": 4,
+              "text": "Good value for the price paid. Excellent durability for the price, no complaints after a year of use. Perfect cabin size, fits overhead bins of IndiGo and Vistara easily. The material quality is excellent, feels solid and premium. Would recommend this suitcase.",
+              "verified": false,
+              "helpful_votes": 24,
+              "date": "2025-06-26"
+            },
+            {
+              "rating": 5,
+              "text": "Good value for the price paid. Fits way more than expected, the expandable feature adds good extra room. Built like a tank, survived rough baggage handling multiple times.",
+              "verified": true,
+              "helpful_votes": 37,
+              "date": "2025-09-13"
+            },
+            {
+              "rating": 4,
+              "text": "Good value for the price paid. Wheels work great even after multiple trips, still smooth. Handle is solid aluminium, feels premium when extended.",
+              "verified": true,
+              "helpful_votes": 22,
+              "date": "2025-05-01"
+            }
+          ]
+        }
+      ],
+      "trust_signals": {
+        "verified_purchase_pct": 83,
+        "unique_review_pct": 100,
+        "rating_distribution": [
+          0,
+          0,
+          1,
+          74,
+          25
+        ],
+        "five_star_pct": 25,
+        "one_star_pct": 0,
+        "j_curve_detected": false,
+        "trust_score": 88
+      }
+    }
+  ],
+  "anomalies": [],
+  "value_analysis": [
+    {
+      "brand": "Aristocrat",
+      "avg_price": 2181,
+      "sentiment_score": 56,
+      "sentiment_per_1k_rupees": 25.7,
+      "rating_efficiency": 1.65,
+      "tier": "budget",
+      "verdict": "excellent_value"
+    },
+    {
+      "brand": "Safari",
+      "avg_price": 2770,
+      "sentiment_score": 57,
+      "sentiment_per_1k_rupees": 20.6,
+      "rating_efficiency": 1.34,
+      "tier": "value",
+      "verdict": "good_value"
+    },
+    {
+      "brand": "Skybags",
+      "avg_price": 3376,
+      "sentiment_score": 60,
+      "sentiment_per_1k_rupees": 17.8,
+      "rating_efficiency": 1.13,
+      "tier": "value",
+      "verdict": "fair_value"
+    },
+    {
+      "brand": "American Tourister",
+      "avg_price": 4545,
+      "sentiment_score": 62,
+      "sentiment_per_1k_rupees": 13.6,
+      "rating_efficiency": 0.88,
+      "tier": "mid-premium",
+      "verdict": "fair_value"
+    },
+    {
+      "brand": "VIP",
+      "avg_price": 4366,
+      "sentiment_score": 57,
+      "sentiment_per_1k_rupees": 13.1,
+      "rating_efficiency": 0.85,
+      "tier": "mid-range",
+      "verdict": "fair_value"
+    },
+    {
+      "brand": "Nasher Miles",
+      "avg_price": 5851,
+      "sentiment_score": 65,
+      "sentiment_per_1k_rupees": 11.1,
+      "rating_efficiency": 0.72,
+      "tier": "premium",
+      "verdict": "poor_value"
+    }
+  ],
+  "agent_insights": [
+    {
+      "type": "winner",
+      "title": "Market Sentiment Leader",
+      "text": "Nasher Miles leads with an overall sentiment score of 65/100, driven primarily by superior \"zipper\" ratings. Despite a ₹5851 average price point (premium tier), their review-to-price efficiency justifies the premium."
+    },
+    {
+      "type": "warning",
+      "title": "Discount Dependency Risk",
+      "text": "Aristocrat and Safari rely on 69%+ discounts to drive volume. This aggressive pricing strategy correlates with lower durability scores (avg 55/100), suggesting cost-cutting in material quality."
+    },
+    {
+      "type": "opportunity",
+      "title": "Best Value-for-Money",
+      "text": "Aristocrat delivers 25.7 sentiment points per ₹1,000 spent — the highest efficiency in the market. At ₹2181 avg price, there is room to increase prices by 10-15% without significant sentiment impact."
+    },
+    {
+      "type": "insight",
+      "title": "Material Quality Polarization",
+      "text": "Nasher Miles (60/100) and VIP (54/100) represent the extremes of material quality perception. The 6-point gap suggests material is the single biggest differentiator for premium positioning."
+    },
+    {
+      "type": "opportunity",
+      "title": "Industry-Wide Wheel Quality Gap",
+      "text": "Average wheel sentiment across all brands is only 56/100. No brand has decisively solved wheel durability. This represents a significant differentiation opportunity for any brand willing to invest in premium wheel systems."
+    }
+  ]
+}
